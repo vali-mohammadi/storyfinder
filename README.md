@@ -1,5 +1,8 @@
 # storyfinder
 
+[![CI](https://github.com/vali-mohammadi/storyfinder/actions/workflows/ci.yml/badge.svg)](https://github.com/vali-mohammadi/storyfinder/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 I build tools that pull short, self-contained pieces out of long recorded conversations. People always ask the same thing about them: how do you know it works?
 
 This repo is my answer for the one part I can score against public data, which is finding where one topic ends and the next begins. It takes a transcript, splits it into chapters, and compares the result with chapters that people made by hand.
