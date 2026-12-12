@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Bitcoin as digital gold and more\"}, {\"start\": 28, \"title\": \"Mainstream adoption and a world of currency choice\"}, {\"start\": 49, \"title\": \"The apple analogy: why pick one currency\"}, {\"start\": 60, \"title\": \"Censorship, choice, and nothing lasting forever\"}, {\"start\": 76, \"title\": \"Fragile vs robust systems and making your own choice\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3766,
+ "output_tokens": 155,
+ "cost_usd": 0.01661,
+ "seconds": 3.0899100303649902
+}

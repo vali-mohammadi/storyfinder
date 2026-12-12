@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Research question: childhood scarcity and later eating\"}, {\"start\": 6, \"title\": \"Data and meat availability proxy\"}, {\"start\": 14, \"title\": \"Difference-in-difference strategy\"}, {\"start\": 20, \"title\": \"Key findings and gender difference\"}, {\"start\": 25, \"title\": \"Parental compensation and health outcomes\"}, {\"start\": 31, \"title\": \"Evidence for a behavioral mechanism\"}, {\"start\": 36, \"title\": \"Next generation and theoretical model\"}, {\"start\": 40, \"title\": \"Contributions and policy implications\"}, {\"start\": 48, \"title\": \"Future research and conclusion\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3283,
+ "output_tokens": 234,
+ "cost_usd": 0.015468,
+ "seconds": 3.623616933822632
+}

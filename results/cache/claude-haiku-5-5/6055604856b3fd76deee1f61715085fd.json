@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Question on Bitcoin vs Ethereum rivalry\"}, {\"start\": 10, \"title\": \"Tribalism and endless forks\"}, {\"start\": 39, \"title\": \"Outsiders see all crypto as weirdos\"}, {\"start\": 66, \"title\": \"Store-of-value vs medium-of-exchange\"}, {\"start\": 71, \"title\": \"Religious schisms analogy\"}, {\"start\": 91, \"title\": \"Stop doctrinal debates, try both\"}, {\"start\": 98, \"title\": \"Ethereum Classic example and closing\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4174,
+ "output_tokens": 1686,
+ "cost_usd": 0.0016776,
+ "seconds": 9.81380581855774
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"What defines a cryptocurrency?\"}, {\"start\": 8, \"title\": \"Checklist: open and borderless\"}, {\"start\": 23, \"title\": \"Neutrality\"}, {\"start\": 29, \"title\": \"Immutability\"}, {\"start\": 39, \"title\": \"Other criteria and why they matter\"}, {\"start\": 48, \"title\": \"Outro\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2933,
+ "output_tokens": 138,
+ "cost_usd": 0.013108,
+ "seconds": 2.9768638610839844
+}

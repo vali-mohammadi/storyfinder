@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction: the wreck removal\"}, {\"start\": 6, \"title\": \"Background: the ship and its owners\"}, {\"start\": 22, \"title\": \"Lead-up to the grounding\"}, {\"start\": 37, \"title\": \"Rescue attempts and salvage delays\"}, {\"start\": 57, \"title\": \"Decision to burn the wreck\"}, {\"start\": 65, \"title\": \"Breakup and the bow\"}, {\"start\": 72, \"title\": \"Blame and lawsuits\"}, {\"start\": 83, \"title\": \"Crew and criminal investigation\"}, {\"start\": 88, \"title\": \"Why the stern had to go\"}, {\"start\": 91, \"title\": \"Removal of the wreck in 2008\"}, {\"start\": 95, \"title\": \"Environmental toll\"}, {\"start\": 97, \"title\": \"Rating and sign-off\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 6087,
+ "output_tokens": 1753,
+ "cost_usd": 0.0020937000000000004,
+ "seconds": 10.453495025634766
+}

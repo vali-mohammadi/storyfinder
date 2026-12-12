@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Question on VeriBlock and fee market impact\"}, {\"start\": 5, \"title\": \"Valid versus spam transactions: the slippery slope of rules\"}, {\"start\": 18, \"title\": \"How the fee market prices block space\"}, {\"start\": 28, \"title\": \"Personal experience with low fees\"}, {\"start\": 38, \"title\": \"Alternatives to a fee market and their costs\"}, {\"start\": 50, \"title\": \"Conclusion: pay the fee and compete\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2752,
+ "output_tokens": 175,
+ "cost_usd": 0.012754,
+ "seconds": 3.1607229709625244
+}

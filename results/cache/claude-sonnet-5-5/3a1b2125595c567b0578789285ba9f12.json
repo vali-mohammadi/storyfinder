@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Personal intro\"}, {\"start\": 5, \"title\": \"Cold open: the mad cow crisis\"}, {\"start\": 12, \"title\": \"Post-war Britain and the rise of intensive farming\"}, {\"start\": 22, \"title\": \"Meat and bone meal feed\"}, {\"start\": 32, \"title\": \"1983: the unknown illness in cows\"}, {\"start\": 45, \"title\": \"Diagnosis of BSE\"}, {\"start\": 54, \"title\": \"Government response and denial\"}, {\"start\": 64, \"title\": \"Max the cat and the jump between species\"}, {\"start\": 70, \"title\": \"Government doubles down as the outbreak peaks\"}, {\"start\": 78, \"title\": \"Human cases: variant CJD\"}, {\"start\": 87, \"title\": \"Government admission and EU ban\"}, {\"start\": 94, \"title\": \"Further fallout: vertical transmission\"}, {\"start\": 97, \"title\": \"How prions and vCJD work\"}, {\"start\": 107, \"title\": \"The public inquiry\"}, {\"start\": 115, \"title\": \"Summary\"}, {\"start\": 117, \"title\": \"Outro and sources\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 7513,
+ "output_tokens": 388,
+ "cost_usd": 0.033928,
+ "seconds": 4.15290093421936
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Difficulty as leading zeros in the target hash\"}, {\"start\": 4, \"title\": \"The limbo bar analogy for difficulty\"}, {\"start\": 29, \"title\": \"How the difficulty target is set via 2016-block retargeting\"}, {\"start\": 45, \"title\": \"Why every node reaches the same answer\"}, {\"start\": 49, \"title\": \"Outro\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2667,
+ "output_tokens": 143,
+ "cost_usd": 0.012093999999999999,
+ "seconds": 3.349219799041748
+}

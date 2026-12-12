@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Can a fair currency work without mining?\"}, {\"start\": 5, \"title\": \"Energy use is not waste: generation matters, not consumption\"}, {\"start\": 22, \"title\": \"Christmas lights, war and other energy uses\"}, {\"start\": 35, \"title\": \"Who decides what energy use is good?\"}, {\"start\": 46, \"title\": \"Mining as a driver for solar and alternative energy\"}, {\"start\": 63, \"title\": \"Flawed extrapolations of Bitcoin energy use\"}, {\"start\": 75, \"title\": \"The same wrong math was used against the internet\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3571,
+ "output_tokens": 210,
+ "cost_usd": 0.016380000000000002,
+ "seconds": 3.5743110179901123
+}

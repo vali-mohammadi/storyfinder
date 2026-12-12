@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction to the BCH hard fork\"}, {\"start\": 8, \"title\": \"BitcoinABC upgrade and how hard forks work\"}, {\"start\": 15, \"title\": \"OP_DATASIGVERIFY\"}, {\"start\": 23, \"title\": \"Canonical transaction ordering\"}, {\"start\": 39, \"title\": \"Competing BSV proposal\"}, {\"start\": 46, \"title\": \"The chain split and hash war\"}, {\"start\": 53, \"title\": \"Drama around the fork\"}, {\"start\": 56, \"title\": \"What coin holders receive\"}, {\"start\": 60, \"title\": \"Effect on Bitcoin\"}, {\"start\": 65, \"title\": \"Viewer question: what is replay protection\"}, {\"start\": 70, \"title\": \"Why replay protection matters\"}, {\"start\": 91, \"title\": \"How replay protection is achieved\"}, {\"start\": 103, \"title\": \"Replay protection in Ethereum and Ethereum Classic\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5077,
+ "output_tokens": 1185,
+ "cost_usd": 0.0016077,
+ "seconds": 7.241497039794922
+}

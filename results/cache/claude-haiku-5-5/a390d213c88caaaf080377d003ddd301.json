@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction: Christmas 1953 tragedy\"}, {\"start\": 5, \"title\": \"The North Island Main Trunk\"}, {\"start\": 8, \"title\": \"The Whangaehu River and lahar risk\"}, {\"start\": 14, \"title\": \"Bridge 136's design\"}, {\"start\": 19, \"title\": \"Earlier damage to the bridge\"}, {\"start\": 27, \"title\": \"Train 626's journey\"}, {\"start\": 31, \"title\": \"The bridge collapse\"}, {\"start\": 37, \"title\": \"Evacuating the carriages\"}, {\"start\": 42, \"title\": \"Rescue and recovery\"}, {\"start\": 46, \"title\": \"News breaks on Christmas morning\"}, {\"start\": 47, \"title\": \"The investigation\"}, {\"start\": 55, \"title\": \"The cause: Crater Lake\"}, {\"start\": 62, \"title\": \"Questions about the bridge design\"}, {\"start\": 64, \"title\": \"Lahar warning system\"}, {\"start\": 65, \"title\": \"Awards for bravery\"}, {\"start\": 67, \"title\": \"Rebuilding and legacy\"}, {\"start\": 69, \"title\": \"Disaster rating and closing\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4820,
+ "output_tokens": 1182,
+ "cost_usd": 0.0015548000000000003,
+ "seconds": 7.371064186096191
+}

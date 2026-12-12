@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Meaning of 'gay science'\"}, {\"start\": 9, \"title\": \"Main themes of the book\"}, {\"start\": 11, \"title\": \"Aphoristic style\"}, {\"start\": 14, \"title\": \"Structure and publication history\"}, {\"start\": 20, \"title\": \"Book as a continuous train of thought\"}, {\"start\": 22, \"title\": \"Convalescence and the preface\"}, {\"start\": 26, \"title\": \"Prelude in Rhymes and rising crescendo\"}, {\"start\": 30, \"title\": \"Sanctus Januarius and amor fati\"}, {\"start\": 38, \"title\": \"Book V: We Fearless Ones\"}, {\"start\": 41, \"title\": \"Parable of the madman\"}, {\"start\": 61, \"title\": \"Death of God and nihilism\"}, {\"start\": 68, \"title\": \"Eternal recurrence\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4458,
+ "output_tokens": 1443,
+ "cost_usd": 0.0016129,
+ "seconds": 8.017253160476685
+}

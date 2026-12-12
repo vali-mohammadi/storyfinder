@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction: central banks and the coronavirus\"}, {\"start\": 7, \"title\": \"Price vs quantity of money\"}, {\"start\": 21, \"title\": \"Which interest rate? Bank deposits vs reserves\"}, {\"start\": 35, \"title\": \"Reserves and central bank power over banks\"}, {\"start\": 46, \"title\": \"How central bank rates influence all other rates\"}, {\"start\": 54, \"title\": \"Controlling the quantity of money\"}, {\"start\": 67, \"title\": \"Do banks have unchecked money creation?\"}, {\"start\": 82, \"title\": \"Raising and lowering rates: tightening and loosening\"}, {\"start\": 96, \"title\": \"The goal: inflation targeting at 2%\"}, {\"start\": 111, \"title\": \"Theory: unemployment, wages and inflation\"}, {\"start\": 119, \"title\": \"How interest rates cool or heat the economy\"}, {\"start\": 132, \"title\": \"Doubts: low rates, little inflation\"}, {\"start\": 140, \"title\": \"Summary and outro\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5386,
+ "output_tokens": 359,
+ "cost_usd": 0.02513,
+ "seconds": 4.3915839195251465
+}

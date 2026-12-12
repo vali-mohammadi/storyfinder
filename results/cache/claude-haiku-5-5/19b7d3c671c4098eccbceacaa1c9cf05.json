@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"What the leading zeros mean\"}, {\"start\": 27, \"title\": \"How the difficulty is adjusted\"}, {\"start\": 49, \"title\": \"Outro and support\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2689,
+ "output_tokens": 827,
+ "cost_usd": 0.0009511000000000001,
+ "seconds": 6.135663986206055
+}

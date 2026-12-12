@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Terminology: Israelites, Israelis, Jews, Hebrews\"}, {\"start\": 26, \"title\": \"Tribes and the tribal confederation\"}, {\"start\": 62, \"title\": \"Book of Judges: overview and the major judges\"}, {\"start\": 101, \"title\": \"Deuteronomistic framework and the cycle of sin and deliverance\"}, {\"start\": 136, \"title\": \"Pre-Deuteronomistic folktales and the nature of the judges\"}, {\"start\": 181, \"title\": \"Ambivalence about kingship and the civil war ending\"}, {\"start\": 222, \"title\": \"Samuel: birth, three crises, and transitional leadership\"}, {\"start\": 279, \"title\": \"Contradictory sources: pro- and anti-monarchic views\"}, {\"start\": 323, \"title\": \"Saul: appointment, decline, and David's rivalry\"}, {\"start\": 395, \"title\": \"David as historical figure and his story's tone\"}, {\"start\": 412, \"title\": \"David's rise, empire, and Nathan's covenant\"}, {\"start\": 457, \"title\": \"Messiah and the Davidic hope\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 17749,
+ "output_tokens": 389,
+ "cost_usd": 0.07488199999999999,
+ "seconds": 5.447187423706055
+}

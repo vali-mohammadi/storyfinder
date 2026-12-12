@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Yeats on magic and the Spiritus Mundi\"}, {\"start\": 18, \"title\": \"The poet as type, impersonal and a crowd\"}, {\"start\": 34, \"title\": \"Man can embody truth but not know it\"}, {\"start\": 56, \"title\": \"Late Yeats: the body, joy and gaiety\"}, {\"start\": 73, \"title\": \"In Memory of Eva Gore-Booth and Con Markievicz\"}, {\"start\": 125, \"title\": \"Fire and the resinous heart\"}, {\"start\": 140, \"title\": \"\\\"Vacillation\\\" and its debates\"}, {\"start\": 192, \"title\": \"The Crazy Jane poems\"}, {\"start\": 233, \"title\": \"Two late views of art: Circus Animals and Lapis Lazuli\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 11014,
+ "output_tokens": 276,
+ "cost_usd": 0.046812,
+ "seconds": 4.434446096420288
+}

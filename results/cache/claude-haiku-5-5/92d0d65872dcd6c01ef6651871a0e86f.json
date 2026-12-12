@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Opening and greeting\"}, {\"start\": 20, \"title\": \"Blockchain as a buzzword\"}, {\"start\": 53, \"title\": \"Five criteria of a real blockchain\"}, {\"start\": 58, \"title\": \"Open: anyone can participate\"}, {\"start\": 64, \"title\": \"Borderless: money as information\"}, {\"start\": 124, \"title\": \"Neutral: the bank and the Oleg story\"}, {\"start\": 210, \"title\": \"Censorship resistance and human rights\"}, {\"start\": 246, \"title\": \"Public: verifiable by everyone\"}, {\"start\": 249, \"title\": \"Open questions about the future\"}, {\"start\": 259, \"title\": \"Smart contracts and DAOs\"}, {\"start\": 274, \"title\": \"Open: access and extensibility\"}, {\"start\": 343, \"title\": \"Platform, not app\"}, {\"start\": 351, \"title\": \"Closing\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 8545,
+ "output_tokens": 1752,
+ "cost_usd": 0.0025848000000000004,
+ "seconds": 10.734484195709229
+}

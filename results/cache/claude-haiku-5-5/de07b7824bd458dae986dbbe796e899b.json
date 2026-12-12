@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Lesson introduction and end-user risk\"}, {\"start\": 7, \"title\": \"Cyber kill chain overview\"}, {\"start\": 12, \"title\": \"Reconnaissance and OSINT\"}, {\"start\": 37, \"title\": \"Weaponization\"}, {\"start\": 43, \"title\": \"Delivery and installation\"}, {\"start\": 57, \"title\": \"Command and control\"}, {\"start\": 63, \"title\": \"Actions and objectives\"}, {\"start\": 68, \"title\": \"Mobile device security\"}, {\"start\": 99, \"title\": \"Bring your own device (BYOD)\"}, {\"start\": 123, \"title\": \"Server hardening\"}, {\"start\": 134, \"title\": \"Closing remarks\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 6144,
+ "output_tokens": 1109,
+ "cost_usd": 0.0017831000000000001,
+ "seconds": 6.937293767929077
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Can a fair currency work without mining?\"}, {\"start\": 5, \"title\": \"Energy use is a subjective judgment\"}, {\"start\": 31, \"title\": \"Bigger polluters and who decides\"}, {\"start\": 43, \"title\": \"Price externalities, not Bitcoin\"}, {\"start\": 63, \"title\": \"Flawed extrapolation math\"}, {\"start\": 75, \"title\": \"The internet was attacked the same way\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3591,
+ "output_tokens": 1340,
+ "cost_usd": 0.0013880000000000001,
+ "seconds": 8.437891960144043
+}

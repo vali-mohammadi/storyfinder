@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction to the Robbers Cave experiment\"}, {\"start\": 13, \"title\": \"Sherif's early life and education\"}, {\"start\": 25, \"title\": \"Political trouble in Turkey and leaving\"}, {\"start\": 30, \"title\": \"Career in the US and McCarthyism\"}, {\"start\": 35, \"title\": \"Carolyn Sherif and FBI scrutiny\"}, {\"start\": 41, \"title\": \"The 1949 ingroup experiment\"}, {\"start\": 62, \"title\": \"The 1953 follow-up and its failure\"}, {\"start\": 66, \"title\": \"Finding 22 boys\"}, {\"start\": 78, \"title\": \"Study design and recording\"}, {\"start\": 89, \"title\": \"Arrival and ingroup formation\"}, {\"start\": 107, \"title\": \"Stage 2: friction begins\"}, {\"start\": 115, \"title\": \"The tournament\"}, {\"start\": 124, \"title\": \"Escalation, raids and the trophy\"}, {\"start\": 144, \"title\": \"Stage 3: water crisis and superordinate goals\"}, {\"start\": 156, \"title\": \"Film and cooperative tasks\"}, {\"start\": 161, \"title\": \"Cedar Lake and the trip home\"}, {\"start\": 169, \"title\": \"Sherif's conclusions\"}, {\"start\": 176, \"title\": \"Realistic conflict theory and sports rivalry\"}, {\"start\": 180, \"title\": \"Criticism: ethics of the study\"}, {\"start\": 183, \"title\": \"Criticism: scientific validity\"}, {\"start\": 194, \"title\": \"Modern re-evaluations\"}, {\"start\": 198, \"title\": \"Ethical rating\"}, {\"start\": 200, \"title\": \"Credits\"}, {\"start\": 207, \"title\": \"Recap teaser\"}, {\"start\": 214, \"title\": \"Sources\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 11012,
+ "output_tokens": 2705,
+ "cost_usd": 0.0035547,
+ "seconds": 14.10578727722168
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Micah introduced\"}, {\"start\": 9, \"title\": \"Micah's denunciations of Israel and Judah\"}, {\"start\": 12, \"title\": \"Micah's view of Zion as corrupt\"}, {\"start\": 24, \"title\": \"Covenant lawsuit in Micah 6\"}, {\"start\": 45, \"title\": \"Micah's structure and interpolation debate\"}, {\"start\": 59, \"title\": \"Manasseh, Josiah and Assyrian decline\"}, {\"start\": 81, \"title\": \"Zephaniah and the Day of the Lord\"}, {\"start\": 116, \"title\": \"Nahum and the fall of Nineveh\"}, {\"start\": 139, \"title\": \"Judah between Egypt and Babylon, two sieges\"}, {\"start\": 149, \"title\": \"Habakkuk and the problem of justice\"}, {\"start\": 193, \"title\": \"Jeremiah's life and background\"}, {\"start\": 199, \"title\": \"Structure and sources of Jeremiah\"}, {\"start\": 218, \"title\": \"Jeremiah against the temple's inviolability\"}, {\"start\": 245, \"title\": \"Jeremiah's political message and yokes\"}, {\"start\": 255, \"title\": \"Baruch and the scroll\"}, {\"start\": 279, \"title\": \"Jeremiah's suffering and Confessions\"}, {\"start\": 302, \"title\": \"Jeremiah's final years in Egypt\"}, {\"start\": 308, \"title\": \"Jeremiah's consolation and new covenant\"}, {\"start\": 347, \"title\": \"Aftermath of the fall of Judah\"}, {\"start\": 352, \"title\": \"Surviving exile without the nation\"}, {\"start\": 367, \"title\": \"Prophets' contribution to Judaism\"}, {\"start\": 370, \"title\": \"Next lecture preview\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 17800,
+ "output_tokens": 2068,
+ "cost_usd": 0.0045938,
+ "seconds": 11.74645209312439
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Intro: permission bits and effective uid\"}, {\"start\": 4, \"title\": \"Directory execute permission for opening files\"}, {\"start\": 13, \"title\": \"Read and write permissions for open modes\"}, {\"start\": 15, \"title\": \"Creating files needs directory write and execute\"}, {\"start\": 17, \"title\": \"Deleting files depends on the directory\"}, {\"start\": 24, \"title\": \"Executing files and interpreted scripts\"}, {\"start\": 28, \"title\": \"Order of uid and gid checks\"}, {\"start\": 39, \"title\": \"Examples of the permission check order\"}, {\"start\": 58, \"title\": \"The rm confirmation prompt\"}, {\"start\": 61, \"title\": \"Wrap-up and next segment\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3667,
+ "output_tokens": 1036,
+ "cost_usd": 0.0012512,
+ "seconds": 6.83925199508667
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\":[{\"start\":0,\"title\":\"Introduction and the five pillars\"},{\"start\":19,\"title\":\"Blockchain versus bullshit\"},{\"start\":57,\"title\":\"Open and borderless: money without location\"},{\"start\":105,\"title\":\"Emoji transaction experiment\"},{\"start\":124,\"title\":\"Neutral: the Oleg bank story\"},{\"start\":184,\"title\":\"What neutrality means\"},{\"start\":210,\"title\":\"Censorship resistance and human rights\"},{\"start\":245,\"title\":\"Public, and what comes next with DAOs\"},{\"start\":274,\"title\":\"Open as permissionless innovation\"},{\"start\":342,\"title\":\"Platform, not an app\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 8576,
+ "output_tokens": 232,
+ "cost_usd": 0.03662,
+ "seconds": 3.9988250732421875
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"The crush on stairway 13\"}, {\"start\": 8, \"title\": \"Introduction\"}, {\"start\": 10, \"title\": \"Background: Ibrox and its early history\"}, {\"start\": 26, \"title\": \"Stairway 13 and the 1960s\"}, {\"start\": 39, \"title\": \"The disaster\"}, {\"start\": 57, \"title\": \"The fatal accident inquiry\"}, {\"start\": 65, \"title\": \"Wheatley inquiry and new safety law\"}, {\"start\": 68, \"title\": \"Civil damages trial\"}, {\"start\": 70, \"title\": \"Rebuilding the stadium\"}, {\"start\": 73, \"title\": \"Channel outro\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4943,
+ "output_tokens": 974,
+ "cost_usd": 0.0014754,
+ "seconds": 6.687929153442383
+}

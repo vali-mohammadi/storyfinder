@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\":[{\"start\":0,\"title\":\"Introduction and password database lookups\"},{\"start\":6,\"title\":\"getpwuid, getpwnam and struct passwd\"},{\"start\":11,\"title\":\"master.passwd, shadow and why hashes are hidden\"},{\"start\":26,\"title\":\"Iterating with getpwent\"},{\"start\":31,\"title\":\"Demo: password lookup program\"},{\"start\":44,\"title\":\"Password hash visibility depends on euid\"},{\"start\":54,\"title\":\"The group database and group passwords\"},{\"start\":63,\"title\":\"Demo: newgrp\"},{\"start\":79,\"title\":\"Group lookup functions and getgroups\"},{\"start\":86,\"title\":\"Implementing the groups command\"},{\"start\":94,\"title\":\"Running groups and id vs groups\"},{\"start\":106,\"title\":\"General pattern of system database functions\"},{\"start\":111,\"title\":\"Recap and next session\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5353,
+ "output_tokens": 303,
+ "cost_usd": 0.024437999999999998,
+ "seconds": 3.8075850009918213
+}

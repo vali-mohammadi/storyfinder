@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Personal intro and the mad cow outbreak\"}, {\"start\": 12, \"title\": \"Post-war farming and meat and bone meal feed\"}, {\"start\": 32, \"title\": \"1983: the first mysterious cases\"}, {\"start\": 49, \"title\": \"BSE named and government response\"}, {\"start\": 64, \"title\": \"Max the cat and the jump to humans\"}, {\"start\": 78, \"title\": \"Young victims and the vCJD link\"}, {\"start\": 90, \"title\": \"EU ban and its fallout\"}, {\"start\": 97, \"title\": \"How prions and vCJD work\"}, {\"start\": 107, \"title\": \"The inquiry\"}, {\"start\": 115, \"title\": \"Summary and outro\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 7565,
+ "output_tokens": 251,
+ "cost_usd": 0.032766,
+ "seconds": 4.036518812179565
+}

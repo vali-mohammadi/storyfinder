@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction and the three timestamps\"}, {\"start\": 14, \"title\": \"Timestamps under common operations\"}, {\"start\": 23, \"title\": \"Changes to file metadata\"}, {\"start\": 28, \"title\": \"Setting timestamps with touch\"}, {\"start\": 43, \"title\": \"In-place edits and the atime/ctime quirk\"}, {\"start\": 54, \"title\": \"Why sed -i creates a new file\"}, {\"start\": 62, \"title\": \"The cost of atime and noatime\"}, {\"start\": 80, \"title\": \"relatime on Linux\"}, {\"start\": 88, \"title\": \"The utimes family of functions\"}, {\"start\": 95, \"title\": \"Recap\"}, {\"start\": 103, \"title\": \"Closing remarks\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4930,
+ "output_tokens": 1424,
+ "cost_usd": 0.0016978000000000002,
+ "seconds": 8.355050325393677
+}

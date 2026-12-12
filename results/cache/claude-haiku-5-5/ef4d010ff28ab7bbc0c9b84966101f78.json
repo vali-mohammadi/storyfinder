@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction\"}, {\"start\": 4, \"title\": \"chmod(2) overview and permission rules\"}, {\"start\": 10, \"title\": \"chmod(2) example program\"}, {\"start\": 21, \"title\": \"chown(2) and ownership rules\"}, {\"start\": 44, \"title\": \"Recap of chmod and chown\"}, {\"start\": 52, \"title\": \"Closing and preview\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3149,
+ "output_tokens": 649,
+ "cost_usd": 0.0009541,
+ "seconds": 5.078810930252075
+}

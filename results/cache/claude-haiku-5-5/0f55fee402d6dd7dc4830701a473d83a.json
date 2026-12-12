@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction\"}, {\"start\": 5, \"title\": \"read(2) behavior\"}, {\"start\": 25, \"title\": \"write(2) behavior\"}, {\"start\": 40, \"title\": \"Example: O_APPEND and offsets\"}, {\"start\": 82, \"title\": \"lseek(2) and file offsets\"}, {\"start\": 109, \"title\": \"Checking whether a descriptor is seekable\"}, {\"start\": 127, \"title\": \"Seeking past EOF creates sparse files\"}, {\"start\": 157, \"title\": \"Copying sparse files\"}, {\"start\": 170, \"title\": \"Sparse files on other systems\"}, {\"start\": 214, \"title\": \"Buffer size and syscall efficiency\"}, {\"start\": 227, \"title\": \"Benchmark setup\"}, {\"start\": 237, \"title\": \"Benchmark results\"}, {\"start\": 252, \"title\": \"Finding the optimal I/O size with stat\"}, {\"start\": 260, \"title\": \"Wrap-up\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 9796,
+ "output_tokens": 2461,
+ "cost_usd": 0.0031895,
+ "seconds": 13.74171495437622
+}

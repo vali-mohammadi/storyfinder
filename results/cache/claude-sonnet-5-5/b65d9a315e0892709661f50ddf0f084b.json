@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction to time in struct stat\"}, {\"start\": 4, \"title\": \"atime, mtime, ctime and ls options\"}, {\"start\": 14, \"title\": \"How common operations change timestamps\"}, {\"start\": 23, \"title\": \"Changing file metadata updates ctime\"}, {\"start\": 28, \"title\": \"touch, permissions and ownership\"}, {\"start\": 43, \"title\": \"In-place edits and when ctime updates\"}, {\"start\": 54, \"title\": \"sed -i creates a new file\"}, {\"start\": 62, \"title\": \"atime cost and the noatime mount option\"}, {\"start\": 76, \"title\": \"Why not noatime everywhere: relatime\"}, {\"start\": 88, \"title\": \"The utimes family of functions\"}, {\"start\": 95, \"title\": \"Recap and outro\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 4959,
+ "output_tokens": 281,
+ "cost_usd": 0.022642,
+ "seconds": 3.6054799556732178
+}

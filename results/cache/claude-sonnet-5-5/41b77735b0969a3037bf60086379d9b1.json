@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Research question: childhood meat scarcity and later eating habits\"}, {\"start\": 6, \"title\": \"Data and meat availability proxy\"}, {\"start\": 14, \"title\": \"Difference-in-difference strategy\"}, {\"start\": 20, \"title\": \"Key findings and gender differences\"}, {\"start\": 25, \"title\": \"Compensatory parental investment explanation\"}, {\"start\": 29, \"title\": \"Health outcomes and behavioral mechanism evidence\"}, {\"start\": 36, \"title\": \"Next generation and theoretical model\"}, {\"start\": 40, \"title\": \"Contributions and policy implications\"}, {\"start\": 48, \"title\": \"Future research and conclusion\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3239,
+ "output_tokens": 242,
+ "cost_usd": 0.015372,
+ "seconds": 3.8681180477142334
+}

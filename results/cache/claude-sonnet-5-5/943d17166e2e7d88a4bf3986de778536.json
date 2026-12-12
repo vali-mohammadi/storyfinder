@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction to defense in depth\"}, {\"start\": 9, \"title\": \"Administrative layer: policies, standards, guidelines\"}, {\"start\": 26, \"title\": \"Procedures and security awareness training\"}, {\"start\": 34, \"title\": \"Physical layer\"}, {\"start\": 39, \"title\": \"Network layer\"}, {\"start\": 41, \"title\": \"Endpoint layer and Cyber Kill Chain\"}, {\"start\": 46, \"title\": \"Application layer security\"}, {\"start\": 49, \"title\": \"Data at the core\"}, {\"start\": 51, \"title\": \"Penetration testing and residual risk\"}, {\"start\": 58, \"title\": \"Monitoring, logging and SIEM\"}, {\"start\": 61, \"title\": \"Closing\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3268,
+ "output_tokens": 265,
+ "cost_usd": 0.015718,
+ "seconds": 3.3460841178894043
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction\"}, {\"start\": 4, \"title\": \"What virtualization and hypervisors are\"}, {\"start\": 8, \"title\": \"Type 1 vs. Type 2 hypervisors\"}, {\"start\": 13, \"title\": \"How Type 1 hypervisors operate\"}, {\"start\": 21, \"title\": \"VMs vs. containers\"}, {\"start\": 24, \"title\": \"Efficiency and rapid provisioning\"}, {\"start\": 30, \"title\": \"Common virtualization attacks\"}, {\"start\": 35, \"title\": \"Hardening VMs\"}, {\"start\": 37, \"title\": \"Isolating VMs with microsegmentation\"}, {\"start\": 40, \"title\": \"Separation of duties and hypervisor hardening\"}, {\"start\": 49, \"title\": \"Securing the host and its OS\"}, {\"start\": 53, \"title\": \"Software-defined networking\"}, {\"start\": 63, \"title\": \"Closing\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3748,
+ "output_tokens": 1379,
+ "cost_usd": 0.0014389000000000001,
+ "seconds": 7.845031023025513
+}

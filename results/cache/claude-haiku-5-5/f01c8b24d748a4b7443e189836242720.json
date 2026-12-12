@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction to the Lightning Network\"}, {\"start\": 3, \"title\": \"Opening and updating payment channels\"}, {\"start\": 29, \"title\": \"Preventing cheating with old channel states\"}, {\"start\": 41, \"title\": \"Routing payments through linked channels\"}, {\"start\": 55, \"title\": \"On-chain settlement only in disputes\"}, {\"start\": 65, \"title\": \"Lightning is not a sidechain\"}, {\"start\": 70, \"title\": \"Scaling and throughput\"}, {\"start\": 80, \"title\": \"SegWit and transaction malleability\"}, {\"start\": 89, \"title\": \"Lightning on altcoins\"}, {\"start\": 99, \"title\": \"Running Lightning nodes\"}, {\"start\": 111, \"title\": \"Network visibility and privacy\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5716,
+ "output_tokens": 1362,
+ "cost_usd": 0.001824,
+ "seconds": 7.904809951782227
+}

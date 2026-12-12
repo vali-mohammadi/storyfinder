@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"No canonical definition; a checklist approach\"}, {\"start\": 11, \"title\": \"Is it open?\"}, {\"start\": 19, \"title\": \"Is it borderless?\"}, {\"start\": 23, \"title\": \"Is it neutral?\"}, {\"start\": 29, \"title\": \"Is it immutable?\"}, {\"start\": 40, \"title\": \"Public verifiability and why these criteria matter\"}, {\"start\": 45, \"title\": \"Systems that fail the checklist\"}, {\"start\": 48, \"title\": \"Outro and support\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2954,
+ "output_tokens": 1290,
+ "cost_usd": 0.0012356,
+ "seconds": 8.135735750198364
+}

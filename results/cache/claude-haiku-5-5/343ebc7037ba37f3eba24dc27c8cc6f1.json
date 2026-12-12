@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Opening hook\"}, {\"start\": 5, \"title\": \"Background and need for a dam\"}, {\"start\": 10, \"title\": \"Geological surveys\"}, {\"start\": 14, \"title\": \"Dam design\"}, {\"start\": 23, \"title\": \"Construction\"}, {\"start\": 25, \"title\": \"Slow filling of the reservoir\"}, {\"start\": 29, \"title\": \"Cracks and leaks\"}, {\"start\": 32, \"title\": \"The disaster\"}, {\"start\": 46, \"title\": \"Aftermath\"}, {\"start\": 52, \"title\": \"Human causes\"}, {\"start\": 58, \"title\": \"Court cases and the designer\"}, {\"start\": 60, \"title\": \"Dam left standing\"}, {\"start\": 61, \"title\": \"Legacy rating\"}, {\"start\": 62, \"title\": \"Outro and channel links\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4336,
+ "output_tokens": 1088,
+ "cost_usd": 0.001411,
+ "seconds": 6.976629972457886
+}

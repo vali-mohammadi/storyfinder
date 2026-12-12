@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Question: full node with a hardware wallet\"}, {\"start\": 5, \"title\": \"Two aspects of monetary sovereignty\"}, {\"start\": 20, \"title\": \"Why combining them is hard\"}, {\"start\": 27, \"title\": \"Connecting hardware wallet to your own node\"}, {\"start\": 36, \"title\": \"Preferred setup and alternatives\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2851,
+ "output_tokens": 140,
+ "cost_usd": 0.012799999999999999,
+ "seconds": 3.601796865463257
+}

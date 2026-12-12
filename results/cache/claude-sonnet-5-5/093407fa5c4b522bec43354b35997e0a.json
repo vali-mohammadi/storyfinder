@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Intro: Frankenstein and reviving the dead\"}, {\"start\": 7, \"title\": \"Brukhonenko's early life and war service\"}, {\"start\": 21, \"title\": \"Suramin and the road to the autojector\"}, {\"start\": 26, \"title\": \"How the autojector works\"}, {\"start\": 32, \"title\": \"First dog experiments in 1926\"}, {\"start\": 39, \"title\": \"Further experiments and the severed head\"}, {\"start\": 48, \"title\": \"The film: Experiments in the Revival of Organisms\"}, {\"start\": 67, \"title\": \"Production, distribution and Haldane\"}, {\"start\": 71, \"title\": \"Was the film faked?\"}, {\"start\": 87, \"title\": \"Aftermath: war, decline and death\"}, {\"start\": 99, \"title\": \"Legacy and rating\"}, {\"start\": 104, \"title\": \"Outro and credits\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 6760,
+ "output_tokens": 306,
+ "cost_usd": 0.030096,
+ "seconds": 4.71158504486084
+}

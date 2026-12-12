@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Psalms protesting innocence vs. historical hymns\"}, {\"start\": 43, \"title\": \"Psalms of blessing and cursing\"}, {\"start\": 60, \"title\": \"Wisdom and Torah psalms\"}, {\"start\": 76, \"title\": \"Psalms as personal spirituality\"}, {\"start\": 88, \"title\": \"The Song of Songs\"}, {\"start\": 121, \"title\": \"Persian rule and the Restoration period\"}, {\"start\": 146, \"title\": \"Chronicles and Cyrus's decree\"}, {\"start\": 173, \"title\": \"Ezra and Nehemiah: sources and chronology\"}, {\"start\": 188, \"title\": \"Rebuilding the temple\"}, {\"start\": 222, \"title\": \"Nehemiah rebuilds Jerusalem's walls\"}, {\"start\": 239, \"title\": \"Ezra's mission and the ban on intermarriage\"}, {\"start\": 267, \"title\": \"Ezra's prayer and interpretation of Torah\"}, {\"start\": 314, \"title\": \"Public Torah reading and covenant renewal\"}, {\"start\": 352, \"title\": \"Reforms as response to history; Jewish identity\"}, {\"start\": 366, \"title\": \"Opposition and diverse interpretations of Torah\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 18246,
+ "output_tokens": 432,
+ "cost_usd": 0.0773,
+ "seconds": 5.098750114440918
+}

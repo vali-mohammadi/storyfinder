@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"\\\"Be your own bank\\\" and the audacity of replacing banks\"}, {\"start\": 22, \"title\": \"Banks as a cartel and the promise of banking as an app\"}, {\"start\": 69, \"title\": \"Security: insiders' concerns vs. how users actually lose funds\"}, {\"start\": 92, \"title\": \"Risk miscalculation: the flying vs. driving analogy\"}, {\"start\": 113, \"title\": \"Complexity as the enemy and the Dunning-Kruger effect\"}, {\"start\": 148, \"title\": \"Example: splitting a seed into four pieces\"}, {\"start\": 170, \"title\": \"Heirs, resilience and intuitively secure interfaces\"}, {\"start\": 189, \"title\": \"Custodial exchanges as crypto-banks and why decentralization matters\"}, {\"start\": 224, \"title\": \"Solving the security problem for ordinary users\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 8501,
+ "output_tokens": 307,
+ "cost_usd": 0.03707,
+ "seconds": 4.046566009521484
+}

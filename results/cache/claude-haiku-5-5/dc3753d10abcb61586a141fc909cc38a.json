@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Bitcoin as digital gold vs everyday money\"}, {\"start\": 28, \"title\": \"Mainstream adoption and many currencies\"}, {\"start\": 49, \"title\": \"Why commit to just one currency\"}, {\"start\": 67, \"title\": \"Dominant platforms don't last\"}, {\"start\": 71, \"title\": \"Who chooses censorable money\"}, {\"start\": 80, \"title\": \"Fragile vs robust monetary systems\"}, {\"start\": 92, \"title\": \"A personal choice\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3784,
+ "output_tokens": 1275,
+ "cost_usd": 0.0013941000000000001,
+ "seconds": 8.16359806060791
+}

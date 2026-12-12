@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Will crypto gentrify as it goes mainstream?\"}, {\"start\": 13, \"title\": \"Predicting banks' blockchain training pipeline\"}, {\"start\": 24, \"title\": \"The Bank of America trainee who discovered Bitcoin\"}, {\"start\": 54, \"title\": \"Corporate-funded training and the Bitcoin epiphany\"}, {\"start\": 64, \"title\": \"Why do tech giants invest in private blockchains?\"}, {\"start\": 90, \"title\": \"Private blockchains: costs with no benefits\"}, {\"start\": 101, \"title\": \"Design-by-committee and consortium failures\"}, {\"start\": 119, \"title\": \"Historical failures of industry standards\"}, {\"start\": 131, \"title\": \"Open development and the intranet of money\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5499,
+ "output_tokens": 272,
+ "cost_usd": 0.024712,
+ "seconds": 3.7099010944366455
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Israelite kingship and royal ideology\"}, {\"start\": 18, \"title\": \"David: poet, warrior, politician, and Jerusalem\"}, {\"start\": 38, \"title\": \"The court history and David's flaws\"}, {\"start\": 83, \"title\": \"The books of Kings and their sources\"}, {\"start\": 96, \"title\": \"Crises resolved, and tension between covenant and monarchy\"}, {\"start\": 122, \"title\": \"Davidic covenant versus Sinai covenant\"}, {\"start\": 135, \"title\": \"Levenson's account of how the two traditions coexist\"}, {\"start\": 160, \"title\": \"Solomon's golden age and archaeological doubts\"}, {\"start\": 188, \"title\": \"Solomon's wisdom, temple, and cosmic mountain Zion\"}, {\"start\": 214, \"title\": \"Solomon's foreign wives, taxation, and social change\"}, {\"start\": 234, \"title\": \"Timeline and the split into two kingdoms\"}, {\"start\": 248, \"title\": \"Northern kingdom: Jeroboam, Omri, Ahab, and Assyrian conquest\"}, {\"start\": 300, \"title\": \"Southern kingdom of Judah to Babylonian exile\"}, {\"start\": 314, \"title\": \"Redaction criticism and the Deuteronomistic school\"}, {\"start\": 344, \"title\": \"Deuteronomistic historiosophy: explaining the fall\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 17990,
+ "output_tokens": 484,
+ "cost_usd": 0.076796,
+ "seconds": 5.474324941635132
+}

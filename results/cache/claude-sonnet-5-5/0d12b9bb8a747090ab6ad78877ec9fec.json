@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\":[{\"start\":0,\"title\":\"Introduction to The Sickness unto Death\"},{\"start\":12,\"title\":\"Meaning of the title and the sickness\"},{\"start\":24,\"title\":\"Part I: The self as a relation\"},{\"start\":39,\"title\":\"Self and God, and Kierkegaard's irony\"},{\"start\":56,\"title\":\"Three kinds of despair\"},{\"start\":59,\"title\":\"Polarities and balance in despair\"},{\"start\":70,\"title\":\"The self as spirit and healthy despair\"},{\"start\":80,\"title\":\"Part II: Despair is sin\"},{\"start\":88,\"title\":\"The final paragraph as key\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 4436,
+ "output_tokens": 219,
+ "cost_usd": 0.01993,
+ "seconds": 3.868605136871338
+}

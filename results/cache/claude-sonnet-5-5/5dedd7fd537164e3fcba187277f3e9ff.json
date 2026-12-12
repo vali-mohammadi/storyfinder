@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Intro: the new bridge and the Sunshine Skyway\"}, {\"start\": 7, \"title\": \"Background: ferry and construction of the first bridge\"}, {\"start\": 21, \"title\": \"The second span and the bridge's lack of protection\"}, {\"start\": 36, \"title\": \"The disaster: Summit Venture's approach\"}, {\"start\": 64, \"title\": \"The collision and its victims\"}, {\"start\": 73, \"title\": \"Investigation and blame\"}, {\"start\": 81, \"title\": \"Aftermath: the new bridge and the fate of the ship\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 6163,
+ "output_tokens": 204,
+ "cost_usd": 0.026688,
+ "seconds": 3.3656110763549805
+}

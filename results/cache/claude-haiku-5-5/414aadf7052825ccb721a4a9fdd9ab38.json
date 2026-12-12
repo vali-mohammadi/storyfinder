@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Metropolis in Ethereum's roadmap\"}, {\"start\": 3, \"title\": \"The four stages of Ethereum\"}, {\"start\": 9, \"title\": \"Why Metropolis was delayed\"}, {\"start\": 12, \"title\": \"Byzantium and Constantinople\"}, {\"start\": 14, \"title\": \"zk-SNARKs for privacy\"}, {\"start\": 17, \"title\": \"Move to proof-of-stake\"}, {\"start\": 29, \"title\": \"Defusing the difficulty bomb\"}, {\"start\": 36, \"title\": \"Account abstraction\"}, {\"start\": 43, \"title\": \"Intermediary accounts paying gas\"}, {\"start\": 50, \"title\": \"Caveats on the plans\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3232,
+ "output_tokens": 794,
+ "cost_usd": 0.0010432,
+ "seconds": 5.18186616897583
+}

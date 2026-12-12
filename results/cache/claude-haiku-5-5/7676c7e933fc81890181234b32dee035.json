@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Recap of Yeats's early development\"}, {\"start\": 9, \"title\": \"Abbey Theatre and the Playboy riots\"}, {\"start\": 15, \"title\": \"Anti-modernism and the middle-class audience\"}, {\"start\": 24, \"title\": \"Introducing Easter, 1916\"}, {\"start\": 73, \"title\": \"Ambivalence and aestheticizing politics\"}, {\"start\": 105, \"title\": \"Yeats's resonance after the London bombings\"}, {\"start\": 109, \"title\": \"Passion, style and history\"}, {\"start\": 124, \"title\": \"Occult symbols and historical vision\"}, {\"start\": 134, \"title\": \"The Second Coming\"}, {\"start\": 154, \"title\": \"The Magi\"}, {\"start\": 166, \"title\": \"Leda and the Swan\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 10273,
+ "output_tokens": 1316,
+ "cost_usd": 0.0027124000000000002,
+ "seconds": 8.713822841644287
+}

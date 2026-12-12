@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Intro: the East Harlem explosion\"}, {\"start\": 5, \"title\": \"Background: New York's sewer, gas and water lines\"}, {\"start\": 19, \"title\": \"Sinking pavement and the damaged sewer\"}, {\"start\": 23, \"title\": \"Con Edison's 2011 gas hookup for building 1642\"}, {\"start\": 31, \"title\": \"The disaster: gas call and explosion\"}, {\"start\": 43, \"title\": \"Emergency response and aftermath\"}, {\"start\": 53, \"title\": \"Investigation and cause\"}, {\"start\": 65, \"title\": \"Blame, settlement and legacy rating\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 4169,
+ "output_tokens": 228,
+ "cost_usd": 0.018952,
+ "seconds": 3.4678761959075928
+}

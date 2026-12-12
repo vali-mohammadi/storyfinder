@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Israelites, Israelis, Jews and Hebrews\"}, {\"start\": 26, \"title\": \"Tribes and the twelve-tribe lists\"}, {\"start\": 62, \"title\": \"Overview of the Book of Judges and its judges\"}, {\"start\": 101, \"title\": \"The Deuteronomistic framework and its cycle\"}, {\"start\": 136, \"title\": \"Folktale elements and the nature of judges\"}, {\"start\": 181, \"title\": \"Kingship tension and the slide into civil war\"}, {\"start\": 222, \"title\": \"Samuel and the crises at Shiloh\"}, {\"start\": 279, \"title\": \"Conflicting sources: pro- and anti-monarchic views\"}, {\"start\": 323, \"title\": \"Saul: appointment, strengths and downfall\"}, {\"start\": 372, \"title\": \"Saul's paranoia, David, and the Song of the Bow\"}, {\"start\": 395, \"title\": \"David's story as historical narrative\"}, {\"start\": 412, \"title\": \"David's rise to kingship and empire\"}, {\"start\": 436, \"title\": \"Nathan's promise and the Davidic covenant and messiah\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 17801,
+ "output_tokens": 393,
+ "cost_usd": 0.07513,
+ "seconds": 4.604048013687134
+}

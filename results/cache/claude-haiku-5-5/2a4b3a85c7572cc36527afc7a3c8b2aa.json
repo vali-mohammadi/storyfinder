@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Personal opening\"}, {\"start\": 5, \"title\": \"Cattle burnings and BSE overview\"}, {\"start\": 11, \"title\": \"Post-war push for food self-sufficiency\"}, {\"start\": 21, \"title\": \"Feeding cattle meat and bone meal\"}, {\"start\": 32, \"title\": \"First unexplained cases (1983-1985)\"}, {\"start\": 40, \"title\": \"Pitsham farm cases in Sussex\"}, {\"start\": 45, \"title\": \"Diagnosis and naming of BSE\"}, {\"start\": 50, \"title\": \"Government response and feed ban\"}, {\"start\": 64, \"title\": \"Max the cat and species jump\"}, {\"start\": 70, \"title\": \"Government denial and mass culling\"}, {\"start\": 77, \"title\": \"Human cases of vCJD\"}, {\"start\": 97, \"title\": \"How prions cause vCJD\"}, {\"start\": 107, \"title\": \"The inquiry\"}, {\"start\": 114, \"title\": \"Aftermath and lifted bans\"}, {\"start\": 115, \"title\": \"Verdict\"}, {\"start\": 117, \"title\": \"Channel credits and sources\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 7537,
+ "output_tokens": 3179,
+ "cost_usd": 0.0030967,
+ "seconds": 17.223876237869263
+}

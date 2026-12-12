@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction: what physics knows and doesn't\"}, {\"start\": 22, \"title\": \"Black body radiation and Planck's quanta\"}, {\"start\": 50, \"title\": \"Einstein, Bohr and the old quantum theory\"}, {\"start\": 68, \"title\": \"Heisenberg, Schroedinger and equivalent theories\"}, {\"start\": 93, \"title\": \"Planck's influence on Hamming's career\"}, {\"start\": 109, \"title\": \"Different theories for the same data\"}, {\"start\": 119, \"title\": \"Quantum mechanics' success and Newton's limits\"}, {\"start\": 140, \"title\": \"Light as particle and wave\"}, {\"start\": 168, \"title\": \"Thoughts our minds cannot think\"}, {\"start\": 179, \"title\": \"Davisson-Germer and the Copenhagen interpretation\"}, {\"start\": 209, \"title\": \"What probability means in quantum mechanics\"}, {\"start\": 230, \"title\": \"Using theories we cannot understand\"}, {\"start\": 244, \"title\": \"The brain and harder problems ahead\"}, {\"start\": 283, \"title\": \"Hidden variables, randomness and free will\"}, {\"start\": 302, \"title\": \"Religion and determinism\"}, {\"start\": 342, \"title\": \"Mind-matter interaction and free will\"}, {\"start\": 362, \"title\": \"Aspect experiments and entanglement\"}, {\"start\": 407, \"title\": \"Measurement, consciousness and Schroedinger's cat\"}, {\"start\": 427, \"title\": \"Understanding, simulation versus experience\"}, {\"start\": 463, \"title\": \"Resistance to computers in education\"}, {\"start\": 489, \"title\": \"Uncertainty principle as Fourier theorem and closing on human beings\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 16069,
+ "output_tokens": 588,
+ "cost_usd": 0.070152,
+ "seconds": 5.474344253540039
+}

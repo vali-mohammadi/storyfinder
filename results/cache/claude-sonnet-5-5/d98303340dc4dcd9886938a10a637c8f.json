@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction: the new Sunshine Skyway opens\"}, {\"start\": 7, \"title\": \"Background: the ferry and the first bridge\"}, {\"start\": 21, \"title\": \"The second span and the bridge's lack of protection\"}, {\"start\": 36, \"title\": \"The disaster: MV Summit Venture approaches in the storm\"}, {\"start\": 64, \"title\": \"The collision and the victims\"}, {\"start\": 73, \"title\": \"The investigation and blame\"}, {\"start\": 81, \"title\": \"Rebuilding the bridge and the ship's fate\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 6208,
+ "output_tokens": 204,
+ "cost_usd": 0.026868,
+ "seconds": 3.777801990509033
+}

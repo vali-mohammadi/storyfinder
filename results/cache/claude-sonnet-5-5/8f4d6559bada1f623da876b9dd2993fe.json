@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction to the Malpasset disaster\"}, {\"start\": 5, \"title\": \"Background: the need for a dam at Fr\u00e9jus\"}, {\"start\": 10, \"title\": \"Geological surveys and site decisions\"}, {\"start\": 14, \"title\": \"Dam design and specifications\"}, {\"start\": 23, \"title\": \"Construction and slow filling of the reservoir\"}, {\"start\": 32, \"title\": \"The disaster: the breach and flood\"}, {\"start\": 41, \"title\": \"Destruction and casualties\"}, {\"start\": 46, \"title\": \"Aftermath: geological causes\"}, {\"start\": 52, \"title\": \"Human and regulatory failures\"}, {\"start\": 58, \"title\": \"Court cases, legacy and rating\"}, {\"start\": 62, \"title\": \"Outro and sources\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 4314,
+ "output_tokens": 281,
+ "cost_usd": 0.020062,
+ "seconds": 4.004725933074951
+}

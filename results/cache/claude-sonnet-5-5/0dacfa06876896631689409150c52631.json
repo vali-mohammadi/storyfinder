@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction to The Sickness unto Death\"}, {\"start\": 7, \"title\": \"Irony and the self-help nature of the book\"}, {\"start\": 12, \"title\": \"Meaning of 'sickness unto death'\"}, {\"start\": 18, \"title\": \"Sickness as a choice and the book's aim\"}, {\"start\": 24, \"title\": \"Part I: The self as a relation\"}, {\"start\": 36, \"title\": \"Self in relation to God\"}, {\"start\": 51, \"title\": \"Despair and the three kinds of despair\"}, {\"start\": 59, \"title\": \"Two components: polarities and the self\"}, {\"start\": 76, \"title\": \"Despair as part of spiritual development\"}, {\"start\": 80, \"title\": \"Part II: Despair is sin\"}, {\"start\": 88, \"title\": \"The final paragraph as key\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 4391,
+ "output_tokens": 287,
+ "cost_usd": 0.020429999999999997,
+ "seconds": 3.948256015777588
+}

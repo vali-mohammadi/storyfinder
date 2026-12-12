@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction and recap\"}, {\"start\": 3, \"title\": \"Limits of one-to-one servers\"}, {\"start\": 6, \"title\": \"Naive two-socket server blocks\"}, {\"start\": 21, \"title\": \"Options for multiple descriptors\"}, {\"start\": 36, \"title\": \"How select(2) works\"}, {\"start\": 47, \"title\": \"Select with two sockets\"}, {\"start\": 59, \"title\": \"One socket, multiple clients\"}, {\"start\": 74, \"title\": \"Forking a child per connection\"}, {\"start\": 89, \"title\": \"Summary of multiplexing and forking\"}, {\"start\": 93, \"title\": \"Alternatives: poll, epoll, kqueue, libevent\"}, {\"start\": 99, \"title\": \"Wrap-up and next steps\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5405,
+ "output_tokens": 896,
+ "cost_usd": 0.0015287999999999999,
+ "seconds": 6.165475130081177
+}

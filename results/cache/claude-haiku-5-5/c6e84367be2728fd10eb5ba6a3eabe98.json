@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"The 'Be your own bank' slogan\"}, {\"start\": 11, \"title\": \"Speaker's background in security\"}, {\"start\": 23, \"title\": \"Banks as centralised cartels\"}, {\"start\": 43, \"title\": \"Bitcoin's killer app is money\"}, {\"start\": 57, \"title\": \"Why 'be your own bank' is difficult\"}, {\"start\": 69, \"title\": \"Security: insiders vs everyone else\"}, {\"start\": 92, \"title\": \"Flying analogy and risk miscalculation\"}, {\"start\": 126, \"title\": \"Complexity and the Dunning-Kruger effect\"}, {\"start\": 148, \"title\": \"Seed-splitting example\"}, {\"start\": 169, \"title\": \"Resilience and inheritance\"}, {\"start\": 182, \"title\": \"Complexity in user interfaces\"}, {\"start\": 189, \"title\": \"Custodial services and honeypots\"}, {\"start\": 212, \"title\": \"Why custodial services defeat the purpose\"}, {\"start\": 221, \"title\": \"Why decentralisation matters\"}, {\"start\": 224, \"title\": \"Two bad options today\"}, {\"start\": 232, \"title\": \"Designing for real users\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 8524,
+ "output_tokens": 2329,
+ "cost_usd": 0.0028691,
+ "seconds": 12.273959159851074
+}

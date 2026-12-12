@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Intro: file sizes for different file types\"}, {\"start\": 9, \"title\": \"Directory size and the dot/dot dot inode puzzle\"}, {\"start\": 26, \"title\": \"Experiment: how directory size grows with entries\"}, {\"start\": 64, \"title\": \"Summary of findings and filename length test\"}, {\"start\": 82, \"title\": \"Inspecting directory structure with hexdump\"}, {\"start\": 104, \"title\": \"Removing and adding entries: why directories don't shrink\"}, {\"start\": 130, \"title\": \"Long filenames and hole reuse\"}, {\"start\": 136, \"title\": \"Recap and exercises\"}, {\"start\": 143, \"title\": \"Outro and next topic\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 6475,
+ "output_tokens": 248,
+ "cost_usd": 0.028376,
+ "seconds": 3.934353828430176
+}

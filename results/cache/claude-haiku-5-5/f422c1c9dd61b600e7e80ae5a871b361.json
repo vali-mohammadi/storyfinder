@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"IoT security and blockchain skepticism\"}, {\"start\": 24, \"title\": \"Solar energy tokens versus ether\"}, {\"start\": 51, \"title\": \"Blockchains and securities markets\"}, {\"start\": 125, \"title\": \"Supply chains and permissioned ledgers\"}, {\"start\": 151, \"title\": \"Blockchains for vehicular communications\"}, {\"start\": 167, \"title\": \"Identity management on blockchains\"}, {\"start\": 189, \"title\": \"Decentralized identity and ethics\"}, {\"start\": 239, \"title\": \"Blockchains for voting\"}, {\"start\": 261, \"title\": \"Token whitepapers and implementation\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 8314,
+ "output_tokens": 1761,
+ "cost_usd": 0.0025431,
+ "seconds": 10.374191761016846
+}

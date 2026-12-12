@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"VeriBlock question from Jonathan\"}, {\"start\": 6, \"title\": \"Valid transactions versus spam\"}, {\"start\": 18, \"title\": \"Fee market as the spam filter\"}, {\"start\": 28, \"title\": \"Author's experience: no problem with fees\"}, {\"start\": 38, \"title\": \"Fees versus subsidies and committee control\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2729,
+ "output_tokens": 1284,
+ "cost_usd": 0.0011876,
+ "seconds": 9.225783109664917
+}

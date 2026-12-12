@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Micah: the rural prophet\"}, {\"start\": 24, \"title\": \"Micah 6: the covenant lawsuit\"}, {\"start\": 45, \"title\": \"Structure of Micah and interpolation\"}, {\"start\": 59, \"title\": \"Historical background: Manasseh, Josiah, Assyria's fall\"}, {\"start\": 82, \"title\": \"Zephaniah: the Day of the Lord\"}, {\"start\": 116, \"title\": \"Nahum: the fall of Nineveh\"}, {\"start\": 139, \"title\": \"Babylonian sieges and Judah's end\"}, {\"start\": 149, \"title\": \"Habakkuk: theodicy and God's justice\"}, {\"start\": 193, \"title\": \"Jeremiah: background and the book's structure\"}, {\"start\": 218, \"title\": \"Jeremiah's Temple Sermon and political message\"}, {\"start\": 255, \"title\": \"Baruch and the writing of the scroll\"}, {\"start\": 279, \"title\": \"Jeremiah's suffering and Confessions\"}, {\"start\": 302, \"title\": \"Jeremiah's consolation and the new covenant\"}, {\"start\": 347, \"title\": \"Exile and the prophets' legacy for Judaism\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 17779,
+ "output_tokens": 417,
+ "cost_usd": 0.075282,
+ "seconds": 4.556918144226074
+}

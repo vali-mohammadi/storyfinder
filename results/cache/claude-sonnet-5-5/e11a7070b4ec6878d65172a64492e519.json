@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Bitcoin Cash hard fork overview\"}, {\"start\": 14, \"title\": \"BitcoinABC change: OP_DATASIGVERIFY\"}, {\"start\": 23, \"title\": \"BitcoinABC change: Canonical Transaction Ordering\"}, {\"start\": 39, \"title\": \"BSV proposal and the competing chains\"}, {\"start\": 54, \"title\": \"Drama, airdrop effect and market impact\"}, {\"start\": 65, \"title\": \"What is replay protection?\"}, {\"start\": 83, \"title\": \"How to split coins and avoid replay\"}, {\"start\": 91, \"title\": \"Replay protection methods and Ethereum Classic\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5109,
+ "output_tokens": 240,
+ "cost_usd": 0.022832,
+ "seconds": 3.653164863586426
+}

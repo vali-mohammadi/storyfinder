@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction: time is weird\"}, {\"start\": 4, \"title\": \"Where time comes from: time(3) and the epoch\"}, {\"start\": 13, \"title\": \"Under the hood: gettimeofday(2)\"}, {\"start\": 23, \"title\": \"Nanosecond precision with clock_gettime(2)\"}, {\"start\": 35, \"title\": \"Converting time_t to struct tm with gmtime(3)\"}, {\"start\": 61, \"title\": \"Leap seconds\"}, {\"start\": 83, \"title\": \"Formatting with asctime(3)\"}, {\"start\": 86, \"title\": \"Local time, timezones and localtime(3)\"}, {\"start\": 106, \"title\": \"Daylight Saving Time and the zoneinfo database\"}, {\"start\": 119, \"title\": \"mktime(3), ctime(3) and strftime(3)\"}, {\"start\": 133, \"title\": \"Summary and conclusion\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 6386,
+ "output_tokens": 317,
+ "cost_usd": 0.02871,
+ "seconds": 4.174896955490112
+}

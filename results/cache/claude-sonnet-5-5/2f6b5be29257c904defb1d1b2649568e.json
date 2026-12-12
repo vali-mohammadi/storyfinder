@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction and the meaning of the title\"}, {\"start\": 6, \"title\": \"The artistic Socrates and the book's themes and style\"}, {\"start\": 14, \"title\": \"Structure and publication history\"}, {\"start\": 22, \"title\": \"Preface and the Prelude in Rhymes\"}, {\"start\": 28, \"title\": \"The crescendo: Books I to IV and Sanctus Januarius\"}, {\"start\": 38, \"title\": \"Book V: We Fearless Ones\"}, {\"start\": 41, \"title\": \"The parable of the madman\"}, {\"start\": 61, \"title\": \"The death of God and nihilism\"}, {\"start\": 67, \"title\": \"The eternal recurrence\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 4434,
+ "output_tokens": 244,
+ "cost_usd": 0.020172000000000002,
+ "seconds": 3.5940470695495605
+}

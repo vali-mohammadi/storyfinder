@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction to virtualization security\"}, {\"start\": 4, \"title\": \"How VMs and hypervisors work\"}, {\"start\": 24, \"title\": \"Benefits of virtualization\"}, {\"start\": 30, \"title\": \"Common attacks on virtual environments\"}, {\"start\": 35, \"title\": \"Hardening VMs\"}, {\"start\": 41, \"title\": \"Hardening the hypervisor\"}, {\"start\": 49, \"title\": \"Host security\"}, {\"start\": 53, \"title\": \"Software-defined networking\"}, {\"start\": 63, \"title\": \"Closing\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3774,
+ "output_tokens": 207,
+ "cost_usd": 0.017162,
+ "seconds": 3.260467290878296
+}

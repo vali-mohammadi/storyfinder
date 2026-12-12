@@ -1,0 +1,14 @@
+{
+  "segment_length": 18,
+  "dev_size": 149,
+  "lexical": {
+    "window": 16,
+    "threshold": 0.0,
+    "dev_f1": 0.2681
+  },
+  "embedding": {
+    "window": 12,
+    "threshold": 0.5,
+    "dev_f1": 0.299
+  }
+}

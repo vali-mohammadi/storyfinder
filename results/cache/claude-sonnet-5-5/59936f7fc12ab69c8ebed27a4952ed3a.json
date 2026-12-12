@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction\"}, {\"start\": 4, \"title\": \"The nearest point of interest problem\"}, {\"start\": 12, \"title\": \"Voronoi tessellation and Delaunay triangulation\"}, {\"start\": 24, \"title\": \"Wang and Tan row-based algorithm\"}, {\"start\": 26, \"title\": \"Rules for discarding points in a row\"}, {\"start\": 39, \"title\": \"The stack procedure\"}, {\"start\": 58, \"title\": \"Linear-time performance\"}, {\"start\": 64, \"title\": \"Geometric derivation of the bisector intersection\"}, {\"start\": 83, \"title\": \"Exact formula and two-pass parallelization\"}, {\"start\": 95, \"title\": \"Wrap-up and next video\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5138,
+ "output_tokens": 259,
+ "cost_usd": 0.023138,
+ "seconds": 3.948820114135742
+}

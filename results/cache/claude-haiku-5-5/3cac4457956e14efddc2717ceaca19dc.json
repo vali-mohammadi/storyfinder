@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"East Harlem explosion\"}, {\"start\": 5, \"title\": \"Background: Park Avenue infrastructure\"}, {\"start\": 19, \"title\": \"Sinking road and sewer damage\"}, {\"start\": 23, \"title\": \"2011 gas hookup at 1642 Park Avenue\"}, {\"start\": 31, \"title\": \"The disaster\"}, {\"start\": 53, \"title\": \"The investigation\"}, {\"start\": 65, \"title\": \"Blame and settlement\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4189,
+ "output_tokens": 1256,
+ "cost_usd": 0.0014656,
+ "seconds": 8.045664072036743
+}

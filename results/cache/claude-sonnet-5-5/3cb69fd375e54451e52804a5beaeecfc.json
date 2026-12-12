@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction to RF spread spectrum\"}, {\"start\": 6, \"title\": \"RF spectrum ranges and assessment\"}, {\"start\": 13, \"title\": \"Electromagnetic interference and an EMI story\"}, {\"start\": 28, \"title\": \"Spread spectrum basics\"}, {\"start\": 34, \"title\": \"FHSS, DSSS and OFDM compared\"}, {\"start\": 43, \"title\": \"Closing\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2743,
+ "output_tokens": 163,
+ "cost_usd": 0.012598,
+ "seconds": 3.345435857772827
+}

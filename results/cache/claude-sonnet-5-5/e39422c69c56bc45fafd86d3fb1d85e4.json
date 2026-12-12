@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction to the Tangiwai disaster\"}, {\"start\": 5, \"title\": \"The North Island Main Trunk and the Whangaehu River\"}, {\"start\": 14, \"title\": \"Bridge 136 and its design\"}, {\"start\": 19, \"title\": \"Earlier damage and repairs to the bridge\"}, {\"start\": 27, \"title\": \"Train 626 and the collapse of the bridge\"}, {\"start\": 37, \"title\": \"Rescue efforts and the death toll\"}, {\"start\": 46, \"title\": \"Investigation of the wreckage\"}, {\"start\": 56, \"title\": \"The crater lake dam failure and lahar\"}, {\"start\": 62, \"title\": \"Aftermath, safety improvements and honours\"}, {\"start\": 69, \"title\": \"Disaster rating and channel outro\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 4797,
+ "output_tokens": 284,
+ "cost_usd": 0.022024,
+ "seconds": 3.815807819366455
+}

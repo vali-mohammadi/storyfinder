@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Writing the final paper: setting aside presuppositions\"}, {\"start\": 24, \"title\": \"Interpreting the text and narrator reliability\"}, {\"start\": 65, \"title\": \"Analyzing Jewish and Christian interpretations\"}, {\"start\": 76, \"title\": \"The Writings and canonical criticism\"}, {\"start\": 103, \"title\": \"Ecclesiastes: introduction and futility\"}, {\"start\": 138, \"title\": \"Death, wisdom and the lack of justice\"}, {\"start\": 170, \"title\": \"Seizing joy and the pious postscript\"}, {\"start\": 207, \"title\": \"Introduction to Psalms and Jane Eyre\"}, {\"start\": 239, \"title\": \"Origins, collections and Davidic attribution\"}, {\"start\": 286, \"title\": \"Communal worship and form criticism\"}, {\"start\": 302, \"title\": \"Hymns of praise and psalms of trust\"}, {\"start\": 340, \"title\": \"Divine kingship and royal psalms\"}, {\"start\": 374, \"title\": \"Psalms of lament and petition\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 18143,
+ "output_tokens": 370,
+ "cost_usd": 0.076268,
+ "seconds": 4.314943790435791
+}

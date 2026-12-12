@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction and recap\"}, {\"start\": 4, \"title\": \"Sizes of other file types\"}, {\"start\": 9, \"title\": \"Directory size on a fresh filesystem\"}, {\"start\": 17, \"title\": \"Dot and dot-dot across filesystems\"}, {\"start\": 26, \"title\": \"How directory size grows with entries\"}, {\"start\": 65, \"title\": \"Filename length and directory entries\"}, {\"start\": 82, \"title\": \"Inspecting directory entry layout\"}, {\"start\": 136, \"title\": \"Recap and wrap-up\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 6490,
+ "output_tokens": 1257,
+ "cost_usd": 0.0019263000000000001,
+ "seconds": 8.17239785194397
+}

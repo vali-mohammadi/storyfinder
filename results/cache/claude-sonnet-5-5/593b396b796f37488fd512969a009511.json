@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Intro: file size for different file types\"}, {\"start\": 9, \"title\": \"Directory size and the same inode on different devices\"}, {\"start\": 26, \"title\": \"Experiments: how directory size grows and never shrinks\"}, {\"start\": 64, \"title\": \"Does filename length matter? Limits of 255 characters\"}, {\"start\": 82, \"title\": \"Inspecting directory structure with hexdump\"}, {\"start\": 104, \"title\": \"Removing and adding entries: how records are reused\"}, {\"start\": 130, \"title\": \"Long filenames and hole reuse\"}, {\"start\": 136, \"title\": \"Recap and exercises\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 6523,
+ "output_tokens": 225,
+ "cost_usd": 0.028338,
+ "seconds": 3.72432804107666
+}

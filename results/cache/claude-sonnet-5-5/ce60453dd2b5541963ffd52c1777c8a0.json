@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction\"}, {\"start\": 4, \"title\": \"How virtualization works: VMs and hypervisors\"}, {\"start\": 8, \"title\": \"Type 1 vs Type 2 hypervisors\"}, {\"start\": 13, \"title\": \"Type 1 architecture and guest VMs\"}, {\"start\": 21, \"title\": \"VMs versus containers\"}, {\"start\": 24, \"title\": \"Benefits of virtualization\"}, {\"start\": 30, \"title\": \"Common attacks: trojan appliances and VM jumping\"}, {\"start\": 35, \"title\": \"Hardening VMs and isolation\"}, {\"start\": 41, \"title\": \"Hardening the hypervisor\"}, {\"start\": 49, \"title\": \"Host security\"}, {\"start\": 53, \"title\": \"Software-defined networking\"}, {\"start\": 63, \"title\": \"Closing\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3726,
+ "output_tokens": 297,
+ "cost_usd": 0.01787,
+ "seconds": 4.221748352050781
+}

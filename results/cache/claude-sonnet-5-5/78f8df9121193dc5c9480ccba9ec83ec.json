@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Explosion in East Harlem\"}, {\"start\": 5, \"title\": \"Background: Park Avenue's sewer and utilities\"}, {\"start\": 19, \"title\": \"Sinking pavement and the 2011 gas hookup\"}, {\"start\": 31, \"title\": \"The day of the disaster\"}, {\"start\": 53, \"title\": \"Investigation and cause\"}, {\"start\": 65, \"title\": \"Blame, settlement and rating\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 4215,
+ "output_tokens": 163,
+ "cost_usd": 0.018486,
+ "seconds": 3.761944055557251
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Psalms protesting Israel's innocence vs. Deuteronomistic hymns\"}, {\"start\": 43, \"title\": \"Psalms of blessing and cursing\"}, {\"start\": 60, \"title\": \"Wisdom and Torah psalms\"}, {\"start\": 76, \"title\": \"Categorizing the psalms and their lasting appeal\"}, {\"start\": 88, \"title\": \"The Song of Songs\"}, {\"start\": 121, \"title\": \"Persian conquest and the Restoration period\"}, {\"start\": 146, \"title\": \"Chronicles and Cyrus' decree\"}, {\"start\": 173, \"title\": \"Ezra and Nehemiah: sources and chronology\"}, {\"start\": 188, \"title\": \"First return and rebuilding the temple\"}, {\"start\": 222, \"title\": \"Nehemiah rebuilds Jerusalem's walls\"}, {\"start\": 239, \"title\": \"Ezra's mission and the ban on foreign marriages\"}, {\"start\": 267, \"title\": \"Ezra's prayer and interpretation of Israel's history\"}, {\"start\": 291, \"title\": \"Ezra's expansive reading of intermarriage law\"}, {\"start\": 314, \"title\": \"Public reading of Torah and renewal of the covenant\"}, {\"start\": 347, \"title\": \"Enforcing the covenant: Sabbath and intermarriage\"}, {\"start\": 366, \"title\": \"Opposition and diversity of interpretation\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 18191,
+ "output_tokens": 491,
+ "cost_usd": 0.07767,
+ "seconds": 4.970360040664673
+}

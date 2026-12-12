@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction and permission check overview\"}, {\"start\": 4, \"title\": \"Permissions needed for directories and paths\"}, {\"start\": 13, \"title\": \"Permissions for open, create, delete, execute\"}, {\"start\": 28, \"title\": \"Order of euid/egid permission checks\"}, {\"start\": 39, \"title\": \"Worked examples of permission checks\"}, {\"start\": 58, \"title\": \"rm prompt versus unlink syscall\"}, {\"start\": 61, \"title\": \"Wrap-up and next segment\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3639,
+ "output_tokens": 189,
+ "cost_usd": 0.016442000000000002,
+ "seconds": 3.94673490524292
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction and recap\"}, {\"start\": 4, \"title\": \"The chmod(2) family and permission rules\"}, {\"start\": 10, \"title\": \"chmod(2) code example and demo\"}, {\"start\": 21, \"title\": \"The chown(2) family and ownership rules\"}, {\"start\": 29, \"title\": \"chown(2) code example and demo\"}, {\"start\": 44, \"title\": \"Recap and next segment\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3177,
+ "output_tokens": 155,
+ "cost_usd": 0.014254,
+ "seconds": 2.866450071334839
+}

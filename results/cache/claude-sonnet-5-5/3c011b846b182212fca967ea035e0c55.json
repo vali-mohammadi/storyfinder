@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Overview of the Bitcoin Cash hard fork\"}, {\"start\": 14, \"title\": \"The two ABC changes: OP_DATASIGVERIFY and CTOR\"}, {\"start\": 39, \"title\": \"BSV proposal and the competing chains\"}, {\"start\": 53, \"title\": \"Drama, airdrop effect, and impact on Bitcoin\"}, {\"start\": 65, \"title\": \"What is replay protection?\"}, {\"start\": 91, \"title\": \"Ways to achieve replay protection\"}, {\"start\": 103, \"title\": \"Replay protection in Ethereum Classic and other chains\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5059,
+ "output_tokens": 221,
+ "cost_usd": 0.022442,
+ "seconds": 3.832749128341675
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction: the Robbers Cave boys\"}, {\"start\": 13, \"title\": \"Muzafer Sherif's early life and career\"}, {\"start\": 35, \"title\": \"Carolyn Sherif and the FBI watch list\"}, {\"start\": 41, \"title\": \"Ingroups and the 1949 Middle Grove experiment\"}, {\"start\": 63, \"title\": \"The failed 1953 study\"}, {\"start\": 66, \"title\": \"Recruiting 22 boys and planning the three stages\"}, {\"start\": 89, \"title\": \"Stage 1: forming the Eagles and Rattlers\"}, {\"start\": 107, \"title\": \"Stage 2: the tournament and friction\"}, {\"start\": 123, \"title\": \"Flag burning and cabin raids\"}, {\"start\": 144, \"title\": \"Stage 3: integration and shared goals\"}, {\"start\": 169, \"title\": \"Sherif's conclusions and realistic conflict theory\"}, {\"start\": 180, \"title\": \"Criticism and ethical rating\"}, {\"start\": 200, \"title\": \"Channel outro and summary\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 11041,
+ "output_tokens": 375,
+ "cost_usd": 0.04791,
+ "seconds": 4.165379047393799
+}

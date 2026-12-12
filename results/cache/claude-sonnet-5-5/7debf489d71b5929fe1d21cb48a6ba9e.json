@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction and chmod(2) family\"}, {\"start\": 10, \"title\": \"chmod(2) code example and demo\"}, {\"start\": 21, \"title\": \"chown(2) rules and permissions\"}, {\"start\": 29, \"title\": \"chown(2) code example and demo\"}, {\"start\": 44, \"title\": \"Recap and security considerations\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3129,
+ "output_tokens": 132,
+ "cost_usd": 0.013832,
+ "seconds": 2.8606667518615723
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Transactions from orphaned blocks\"}, {\"start\": 12, \"title\": \"Question about a stuck low-fee transaction\"}, {\"start\": 18, \"title\": \"Why transactions get stuck in the mempool\"}, {\"start\": 21, \"title\": \"Sending with a one-satoshi-per-byte fee\"}, {\"start\": 26, \"title\": \"Replace-by-fee to unstick transactions\"}, {\"start\": 38, \"title\": \"Child pays for parent\"}, {\"start\": 49, \"title\": \"Wallet refusing a higher-fee double-spend\"}, {\"start\": 52, \"title\": \"Author's fee practice and payroll example\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3503,
+ "output_tokens": 1216,
+ "cost_usd": 0.0013084000000000001,
+ "seconds": 7.541772127151489
+}

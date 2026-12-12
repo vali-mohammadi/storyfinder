@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Assignment and Stevens as a comic poet\"}, {\"start\": 18, \"title\": \"Imagination and metapoetry\"}, {\"start\": 24, \"title\": \"Poetry as experiment and new stage\"}, {\"start\": 34, \"title\": \"Poetry as redemption and the debate with Eliot\"}, {\"start\": 55, \"title\": \"Sunday Morning: context and first stanza\"}, {\"start\": 71, \"title\": \"The peignoir and poetry as feminine space\"}, {\"start\": 90, \"title\": \"Poetry, leisure, and Stevens's divided life\"}, {\"start\": 106, \"title\": \"Divinity must live on earth\"}, {\"start\": 119, \"title\": \"Paradise must include death\"}, {\"start\": 128, \"title\": \"Closing stanza: the empty tomb and the world\"}, {\"start\": 154, \"title\": \"The Poems of Our Climate: introduction\"}, {\"start\": 163, \"title\": \"Clear water, carnations, and the imperfect\"}, {\"start\": 196, \"title\": \"The Man on the Dump\"}, {\"start\": 237, \"title\": \"'The the' and language as the source of truth\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 11439,
+ "output_tokens": 1604,
+ "cost_usd": 0.0030895999999999996,
+ "seconds": 10.280971050262451
+}

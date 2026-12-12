@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Question on Bitcoin vs Ethereum antagonism\"}, {\"start\": 10, \"title\": \"Tribalism and the cycle of splinter factions\"}, {\"start\": 39, \"title\": \"Outsiders see us all as weirdos\"}, {\"start\": 66, \"title\": \"Store-of-value vs medium-of-exchange and doctrinal schisms\"}, {\"start\": 99, \"title\": \"Explaining blockchain to outsiders: the right one\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 4153,
+ "output_tokens": 171,
+ "cost_usd": 0.018318,
+ "seconds": 4.2727131843566895
+}

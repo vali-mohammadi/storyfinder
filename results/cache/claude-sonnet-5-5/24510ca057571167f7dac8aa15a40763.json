@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction and recap of IPC\"}, {\"start\": 6, \"title\": \"Problem: handling multiple sockets sequentially blocks\"}, {\"start\": 21, \"title\": \"Options for multiple file descriptors\"}, {\"start\": 36, \"title\": \"The select(2) system call\"}, {\"start\": 47, \"title\": \"Using select to handle two sockets\"}, {\"start\": 58, \"title\": \"Select on a single socket and its limits\"}, {\"start\": 74, \"title\": \"Forking a child per connection\"}, {\"start\": 89, \"title\": \"Summary and alternatives (poll, epoll, kqueue, libevent)\"}, {\"start\": 99, \"title\": \"Wrap-up and HTTP server project\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5385,
+ "output_tokens": 251,
+ "cost_usd": 0.024045999999999998,
+ "seconds": 4.566510200500488
+}

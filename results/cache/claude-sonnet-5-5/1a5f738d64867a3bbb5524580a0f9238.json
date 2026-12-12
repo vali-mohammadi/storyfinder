@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Multi-sig setup for heirs question\"}, {\"start\": 6, \"title\": \"The $5 wrench problem and multi-sig with hardware wallets\"}, {\"start\": 27, \"title\": \"Inheritance planning book recommendation\"}, {\"start\": 30, \"title\": \"Rubber-hose cryptanalysis and reducing control\"}, {\"start\": 56, \"title\": \"Inheritance via timelocks and covenants\"}, {\"start\": 68, \"title\": \"Why smart-contract inheritance isn't ready\"}, {\"start\": 81, \"title\": \"Legal and technical plans, and the human factor\"}, {\"start\": 99, \"title\": \"Multi-generational custody and the burden of owning keys\"}, {\"start\": 116, \"title\": \"Progress, usability barriers, and entrepreneurial opportunity\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 6961,
+ "output_tokens": 285,
+ "cost_usd": 0.03069,
+ "seconds": 4.146111965179443
+}

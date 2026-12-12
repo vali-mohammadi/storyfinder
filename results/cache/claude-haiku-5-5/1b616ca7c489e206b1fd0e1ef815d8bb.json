@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Publishing the seed with a passphrase\"}, {\"start\": 5, \"title\": \"How BIP-39 derives the master key\"}, {\"start\": 10, \"title\": \"PBKDF2 stretching and hardware speed\"}, {\"start\": 20, \"title\": \"Why hardware limits weaken the passphrase\"}, {\"start\": 38, \"title\": \"Comparison with brain wallets\"}, {\"start\": 56, \"title\": \"Don't roll your own crypto\"}, {\"start\": 91, \"title\": \"Recommended seed storage practice\"}, {\"start\": 108, \"title\": \"PIN versus passphrase\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5212,
+ "output_tokens": 1267,
+ "cost_usd": 0.0016757,
+ "seconds": 7.96551513671875
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Meaning of the title \\\"Gay Science\\\"\"}, {\"start\": 9, \"title\": \"Themes and aphoristic style of the book\"}, {\"start\": 14, \"title\": \"Structure and editions\"}, {\"start\": 22, \"title\": \"Preface and the Prelude in Rhymes\"}, {\"start\": 28, \"title\": \"Books I\u2013IV and Sanctus Januarius\"}, {\"start\": 38, \"title\": \"Book V: We Fearless Ones\"}, {\"start\": 41, \"title\": \"The parable of the madman\"}, {\"start\": 61, \"title\": \"Death of God and nihilism\"}, {\"start\": 67, \"title\": \"Eternal recurrence and the overman\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 4484,
+ "output_tokens": 241,
+ "cost_usd": 0.020342,
+ "seconds": 3.7326691150665283
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Recap: Yeats's development and his audience\"}, {\"start\": 15, \"title\": \"Hostility to the middle class and reactionary modernism\"}, {\"start\": 24, \"title\": \"Introducing \\\"Easter, 1916\\\"\"}, {\"start\": 32, \"title\": \"Reading the first two stanzas\"}, {\"start\": 50, \"title\": \"The refrain: \\\"All changed, changed utterly\\\"\"}, {\"start\": 68, \"title\": \"Aestheticizing political violence\"}, {\"start\": 75, \"title\": \"Contradictory attitudes and the final stanza\"}, {\"start\": 97, \"title\": \"Tragic action, implication, and modern resonance\"}, {\"start\": 109, \"title\": \"Poetic style and history as myth\"}, {\"start\": 124, \"title\": \"Occult symbolism and \\\"The Second Coming\\\"\"}, {\"start\": 144, \"title\": \"Spiritus Mundi and the end of the Christian era\"}, {\"start\": 154, \"title\": \"\\\"The Magi\\\" and the bestial divine\"}, {\"start\": 166, \"title\": \"\\\"Leda and the Swan\\\"\"}, {\"start\": 173, \"title\": \"Interpreting the myth: force, history, and the swan\"}, {\"start\": 186, \"title\": \"Rhetorical questions and the unanswered final question\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 10304,
+ "output_tokens": 436,
+ "cost_usd": 0.045572,
+ "seconds": 4.633849143981934
+}

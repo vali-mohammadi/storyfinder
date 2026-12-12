@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Question: gentrification of crypto\"}, {\"start\": 4, \"title\": \"Corporate blockchain and the Bank of America trainee story\"}, {\"start\": 64, \"title\": \"Question: why do tech giants invest in private blockchains?\"}, {\"start\": 72, \"title\": \"Hype and the flaws of private blockchains\"}, {\"start\": 101, \"title\": \"Design-by-committee and failed industry standards\"}, {\"start\": 131, \"title\": \"Open development wins; the intranet of money\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5448,
+ "output_tokens": 182,
+ "cost_usd": 0.023608,
+ "seconds": 3.241352081298828
+}

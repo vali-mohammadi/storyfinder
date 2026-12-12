@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction to RF wireless media\"}, {\"start\": 6, \"title\": \"RF frequency ranges and coverage assessment\"}, {\"start\": 13, \"title\": \"Electromagnetic interference and manufacturing floors\"}, {\"start\": 28, \"title\": \"Spread spectrum basics\"}, {\"start\": 34, \"title\": \"Frequency-hopping spread spectrum (FHSS)\"}, {\"start\": 37, \"title\": \"Direct sequence spread spectrum (DSSS)\"}, {\"start\": 41, \"title\": \"Orthogonal frequency division multiplexing (OFDM)\"}, {\"start\": 43, \"title\": \"Closing remarks\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2713,
+ "output_tokens": 696,
+ "cost_usd": 0.0008904,
+ "seconds": 4.732884883880615
+}

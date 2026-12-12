@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Assignment and Stevens as a happy, comic poet\"}, {\"start\": 17, \"title\": \"Imagination, meta-poetry and poetry as redemption\"}, {\"start\": 55, \"title\": \"\\\"Sunday Morning\\\": the end of the Christian era\"}, {\"start\": 71, \"title\": \"The female figure and gendered poetry\"}, {\"start\": 93, \"title\": \"Stevens's divided life and bourgeois paradise\"}, {\"start\": 103, \"title\": \"Paradise on earth that includes death\"}, {\"start\": 127, \"title\": \"Final stanza: an unsponsored, secular world\"}, {\"start\": 154, \"title\": \"\\\"The Poems of Our Climate\\\": the imperfect as paradise\"}, {\"start\": 196, \"title\": \"\\\"The Man on the Dump\\\": waste and clich\u00e9\"}, {\"start\": 221, \"title\": \"Rejecting the trash and beating the tin can\"}, {\"start\": 239, \"title\": \"\\\"The the\\\": truth as linguistic act\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 11466,
+ "output_tokens": 345,
+ "cost_usd": 0.04931,
+ "seconds": 4.574713230133057
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Opening: Seattle show and sellout\"}, {\"start\": 18, \"title\": \"Crypto bubble cycles\"}, {\"start\": 34, \"title\": \"Why crypto matters outside the West\"}, {\"start\": 46, \"title\": \"Defining success for businesses\"}, {\"start\": 65, \"title\": \"Outsiders and the zero-sum assumption\"}, {\"start\": 82, \"title\": \"Where zero-sum thinking comes from\"}, {\"start\": 95, \"title\": \"Zero-sum thinking in crypto projects\"}, {\"start\": 117, \"title\": \"Open source as a creative commons\"}, {\"start\": 133, \"title\": \"Welcoming newcomers\"}, {\"start\": 155, \"title\": \"Creative commons vs tragedy of the commons\"}, {\"start\": 159, \"title\": \"Sharing books and attention\"}, {\"start\": 164, \"title\": \"Publishing open-source books\"}, {\"start\": 185, \"title\": \"Investors and the pressure to win\"}, {\"start\": 198, \"title\": \"Beware of \\\"professional\\\" advice\"}, {\"start\": 213, \"title\": \"Principles as competitive differentiator\"}, {\"start\": 236, \"title\": \"Closing: building a creative commons\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 7356,
+ "output_tokens": 2002,
+ "cost_usd": 0.0024720000000000002,
+ "seconds": 11.524654865264893
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"What happens to transactions in orphaned blocks\"}, {\"start\": 12, \"title\": \"Stuck one-satoshi transaction question\"}, {\"start\": 21, \"title\": \"Is a one-satoshi-per-byte fee possible?\"}, {\"start\": 29, \"title\": \"Replace-by-fee (RBF)\"}, {\"start\": 38, \"title\": \"Child Pays For Parent (CPFP)\"}, {\"start\": 49, \"title\": \"Why the wallet refuses to bump the fee\"}, {\"start\": 52, \"title\": \"Personal fee strategy and payroll example\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3484,
+ "output_tokens": 212,
+ "cost_usd": 0.016052,
+ "seconds": 3.557795286178589
+}

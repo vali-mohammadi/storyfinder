@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Be your own bank: audacity and hubris\"}, {\"start\": 22, \"title\": \"Banks as a cartel and the killer app\"}, {\"start\": 56, \"title\": \"Banking as an app, and the security gap\"}, {\"start\": 79, \"title\": \"Real causes of crypto loss\"}, {\"start\": 92, \"title\": \"Flying vs driving: misjudging risk\"}, {\"start\": 113, \"title\": \"Complexity as the enemy of security\"}, {\"start\": 131, \"title\": \"Dunning-Kruger and the split seed example\"}, {\"start\": 170, \"title\": \"Heirs, resilience and intuitive interfaces\"}, {\"start\": 189, \"title\": \"Custodial exchanges are just new banks\"}, {\"start\": 224, \"title\": \"Solving the choice between two bad options\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 8548,
+ "output_tokens": 280,
+ "cost_usd": 0.036988,
+ "seconds": 4.467345952987671
+}

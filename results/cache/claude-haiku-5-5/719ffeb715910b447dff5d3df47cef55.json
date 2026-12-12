@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Douglass's Fourth of July speech\"}, {\"start\": 21, \"title\": \"Context of the speech\"}, {\"start\": 30, \"title\": \"Course focus: citizenship\"}, {\"start\": 42, \"title\": \"Moving back to the 1770s\"}, {\"start\": 43, \"title\": \"Childhood field trip to Concord\"}, {\"start\": 60, \"title\": \"The headstone in Concord\"}, {\"start\": 99, \"title\": \"John Jack's life and epitaph\"}, {\"start\": 150, \"title\": \"Ellison on freedom and slavery\"}, {\"start\": 158, \"title\": \"Confederate scrip and national myths\"}, {\"start\": 177, \"title\": \"Several histories of the post-emancipation era\"}, {\"start\": 200, \"title\": \"Relevance today: flags\"}, {\"start\": 214, \"title\": \"Obama's election and post-racial claims\"}, {\"start\": 235, \"title\": \"Confederate scrip and Calhoun College\"}, {\"start\": 272, \"title\": \"Gone with the Wind freshman ball\"}, {\"start\": 292, \"title\": \"Trethewey's poem 'Southern History'\"}, {\"start\": 305, \"title\": \"Local history at Yale\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 10913,
+ "output_tokens": 3500,
+ "cost_usd": 0.0039324,
+ "seconds": 18.027106046676636
+}

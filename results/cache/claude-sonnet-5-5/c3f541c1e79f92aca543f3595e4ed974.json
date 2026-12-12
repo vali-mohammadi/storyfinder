@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Intro and question on Lightning\"}, {\"start\": 2, \"title\": \"How payment channels work\"}, {\"start\": 29, \"title\": \"Preventing cheating with penalties\"}, {\"start\": 39, \"title\": \"Summary of a single channel\"}, {\"start\": 41, \"title\": \"Linking channels with HTLC routing\"}, {\"start\": 55, \"title\": \"Blockchain as the court of last resort\"}, {\"start\": 65, \"title\": \"Is Lightning a sidechain?\"}, {\"start\": 70, \"title\": \"Scaling under heavy load\"}, {\"start\": 80, \"title\": \"Does Lightning require SegWit?\"}, {\"start\": 89, \"title\": \"Lightning on altcoins and cross-currency payments\"}, {\"start\": 99, \"title\": \"Who runs Lightning nodes?\"}, {\"start\": 111, \"title\": \"Network size, privacy and onion routing\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5750,
+ "output_tokens": 311,
+ "cost_usd": 0.026105999999999997,
+ "seconds": 3.8134188652038574
+}

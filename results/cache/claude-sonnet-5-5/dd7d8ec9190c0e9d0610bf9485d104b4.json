@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Intro: central banks and the coronavirus\"}, {\"start\": 6, \"title\": \"Price vs. quantity of money\"}, {\"start\": 23, \"title\": \"Types of money and why bank rates follow the central bank\"}, {\"start\": 42, \"title\": \"How central bank rates influence all other rates\"}, {\"start\": 54, \"title\": \"Controlling the quantity of money\"}, {\"start\": 67, \"title\": \"Can banks create money without limits?\"}, {\"start\": 82, \"title\": \"Tightening and loosening via interest rates\"}, {\"start\": 96, \"title\": \"Goal of monetary policy: inflation targeting\"}, {\"start\": 111, \"title\": \"Theory: unemployment, wages and inflation\"}, {\"start\": 119, \"title\": \"How interest rates cool or stimulate the economy\"}, {\"start\": 132, \"title\": \"Doubts about the theory in practice\"}, {\"start\": 140, \"title\": \"Summary and outro\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5338,
+ "output_tokens": 326,
+ "cost_usd": 0.024607999999999998,
+ "seconds": 4.079880952835083
+}

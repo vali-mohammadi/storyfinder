@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Overview of defense in depth\"}, {\"start\": 9, \"title\": \"Administrative layer: policies and standards\"}, {\"start\": 34, \"title\": \"Physical and network layers\"}, {\"start\": 41, \"title\": \"Endpoint hardening\"}, {\"start\": 46, \"title\": \"Application security\"}, {\"start\": 49, \"title\": \"Data at the core\"}, {\"start\": 51, \"title\": \"Residual risk and penetration testing\"}, {\"start\": 58, \"title\": \"Monitoring and log management\"}, {\"start\": 61, \"title\": \"Closing remarks\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3242,
+ "output_tokens": 941,
+ "cost_usd": 0.0011187,
+ "seconds": 6.407776832580566
+}

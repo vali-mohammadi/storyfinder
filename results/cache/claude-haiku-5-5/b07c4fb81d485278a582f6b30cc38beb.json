@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction\"}, {\"start\": 4, \"title\": \"Where time comes from\"}, {\"start\": 8, \"title\": \"The time(3) function\"}, {\"start\": 13, \"title\": \"time(3) wraps gettimeofday(2)\"}, {\"start\": 23, \"title\": \"Ignored timezone argument and clock_gettime(2)\"}, {\"start\": 38, \"title\": \"Why we need human-readable dates\"}, {\"start\": 43, \"title\": \"Breaking time_t into struct tm with gmtime(3)\"}, {\"start\": 50, \"title\": \"Quirks of struct tm\"}, {\"start\": 61, \"title\": \"Leap seconds\"}, {\"start\": 83, \"title\": \"Formatting with asctime(3)\"}, {\"start\": 86, \"title\": \"Daylight Saving Time fields\"}, {\"start\": 89, \"title\": \"Local timezones with localtime(3)\"}, {\"start\": 97, \"title\": \"Timezones are absurd\"}, {\"start\": 106, \"title\": \"Daylight Saving Time is absurd\"}, {\"start\": 113, \"title\": \"Timezone data and IANA\"}, {\"start\": 119, \"title\": \"Going back to time_t with mktime(3)\"}, {\"start\": 125, \"title\": \"Custom formats with strftime(3)\"}, {\"start\": 133, \"title\": \"Summary\"}, {\"start\": 142, \"title\": \"Closing\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 6360,
+ "output_tokens": 1668,
+ "cost_usd": 0.0021058,
+ "seconds": 9.386220932006836
+}

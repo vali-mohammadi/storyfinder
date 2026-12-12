@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Deuteronomist's theme of delayed punishment\"}, {\"start\": 30, \"title\": \"Defeat as God's punishment: 2 Kings 17\"}, {\"start\": 61, \"title\": \"Introducing prophecy: former and latter prophets\"}, {\"start\": 79, \"title\": \"Ecstatic, apostolic prophecy and divination\"}, {\"start\": 139, \"title\": \"What prophets do, and women prophets\"}, {\"start\": 154, \"title\": \"Prophecy and kingship\"}, {\"start\": 187, \"title\": \"Yes-men versus true prophets: Micaiah\"}, {\"start\": 264, \"title\": \"Prophets as zealots: Elijah and Baal\"}, {\"start\": 342, \"title\": \"Elijah at Sinai and the still small voice\"}, {\"start\": 383, \"title\": \"Elisha: kingmaker and miracle worker\"}, {\"start\": 407, \"title\": \"Prophet as conscience of the king: Nathan and Elijah\"}, {\"start\": 448, \"title\": \"Overview of the classical prophets' four crises\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 18681,
+ "output_tokens": 368,
+ "cost_usd": 0.07840000000000001,
+ "seconds": 4.822563171386719
+}

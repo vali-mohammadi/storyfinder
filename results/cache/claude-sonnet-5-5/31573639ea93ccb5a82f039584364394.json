@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\":[{\"start\":0,\"title\":\"Seattle crypto-winter vs. sold-out summer\"},{\"start\":18,\"title\":\"Bubble cycles and who really needs crypto\"},{\"start\":46,\"title\":\"Newcomers and the question of success\"},{\"start\":65,\"title\":\"The zero-sum game assumption\"},{\"start\":82,\"title\":\"Free markets vs. monopolies\"},{\"start\":95,\"title\":\"Zero-sum thinking in crypto: maximalism\"},{\"start\":117,\"title\":\"Open source and the creative commons\"},{\"start\":133,\"title\":\"Welcoming newcomers, even shitcoin buyers\"},{\"start\":155,\"title\":\"Sharing, open books and rewards\"},{\"start\":185,\"title\":\"Investors, professionals and amateurs\"},{\"start\":213,\"title\":\"Principles as competitive differentiator\"},{\"start\":236,\"title\":\"Closing: our creative commons\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 7384,
+ "output_tokens": 309,
+ "cost_usd": 0.032622,
+ "seconds": 4.4448158740997314
+}

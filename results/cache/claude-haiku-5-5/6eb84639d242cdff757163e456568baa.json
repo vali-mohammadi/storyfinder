@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Another Time and Auden's perspectives\"}, {\"start\": 20, \"title\": \"Journey to a War photographs\"}, {\"start\": 31, \"title\": \"Mus\u00e9e des Beaux Arts\"}, {\"start\": 78, \"title\": \"In Memory of W.B. Yeats\"}, {\"start\": 153, \"title\": \"In Memory of Sigmund Freud\"}, {\"start\": 197, \"title\": \"In Praise of Limestone\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 11189,
+ "output_tokens": 1048,
+ "cost_usd": 0.0027616000000000003,
+ "seconds": 7.228493928909302
+}

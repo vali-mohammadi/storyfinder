@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction to information theory\"}, {\"start\": 10, \"title\": \"Source, encoding, channel, noise, decoder\"}, {\"start\": 68, \"title\": \"Transmission through space and time; cost of reliability\"}, {\"start\": 99, \"title\": \"Variable-length codes and unique decodability\"}, {\"start\": 153, \"title\": \"Instantaneous decodability\"}, {\"start\": 173, \"title\": \"Average code length examples\"}, {\"start\": 218, \"title\": \"Kraft inequality and its proof\"}, {\"start\": 258, \"title\": \"Exit symbols and levels of language\"}, {\"start\": 288, \"title\": \"Kraft inequality: necessity and constructing codes\"}, {\"start\": 341, \"title\": \"Kraft inequality as measure of a good code; decoding recap\"}, {\"start\": 368, \"title\": \"What is information? Ideas are not in words\"}, {\"start\": 413, \"title\": \"Symbols in the model versus human language\"}, {\"start\": 483, \"title\": \"Summary, variable-length machine instructions, and defining ideas for AI\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 13776,
+ "output_tokens": 364,
+ "cost_usd": 0.05874,
+ "seconds": 5.001327037811279
+}

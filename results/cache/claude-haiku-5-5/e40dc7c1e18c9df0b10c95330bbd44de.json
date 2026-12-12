@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Multisig setup for a couple and their heirs\"}, {\"start\": 6, \"title\": \"The $5 wrench problem and coercion\"}, {\"start\": 15, \"title\": \"Setting up multisig with hardware wallets\"}, {\"start\": 30, \"title\": \"Rubber-hose cryptanalysis and a decoy pot\"}, {\"start\": 56, \"title\": \"Inheritance with timelocks and covenants\"}, {\"start\": 68, \"title\": \"Why smart contracts aren't ready for inheritance\"}, {\"start\": 87, \"title\": \"Balancing legal and technical inheritance plans\"}, {\"start\": 99, \"title\": \"Multi-generational custody and responsibility\"}, {\"start\": 121, \"title\": \"Why difficulty keeps prices low\"}, {\"start\": 137, \"title\": \"Funding better tools by solving pain points\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 6987,
+ "output_tokens": 1521,
+ "cost_usd": 0.0021577000000000002,
+ "seconds": 8.86409592628479
+}

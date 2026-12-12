@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Opening quote and themes of the week\"}, {\"start\": 12, \"title\": \"Chronology of Reconstruction and the Thirteenth Amendment\"}, {\"start\": 35, \"title\": \"Central questions and plan for the lecture\"}, {\"start\": 46, \"title\": \"Lincoln's and Johnson's Presidential Reconstruction\"}, {\"start\": 66, \"title\": \"Congress takes over: Radical Reconstruction\"}, {\"start\": 99, \"title\": \"What freedom meant to whites and blacks\"}, {\"start\": 127, \"title\": \"The Black Codes\"}, {\"start\": 176, \"title\": \"Sharecropping and debt servitude\"}, {\"start\": 205, \"title\": \"Black expectations: Field Order 15 and the Freedmen's Bureau\"}, {\"start\": 242, \"title\": \"Resentment, the Klan, and the Compromise of 1877\"}, {\"start\": 265, \"title\": \"Political posters and the culture of the era\"}, {\"start\": 310, \"title\": \"Closing summary\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 13933,
+ "output_tokens": 354,
+ "cost_usd": 0.059268,
+ "seconds": 4.511608839035034
+}

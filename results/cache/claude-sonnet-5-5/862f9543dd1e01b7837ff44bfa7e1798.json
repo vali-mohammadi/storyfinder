@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Yeats on magic and the Spiritus Mundi\"}, {\"start\": 18, \"title\": \"The poet as type: phantasmagoria and impersonality\"}, {\"start\": 34, \"title\": \"Embodying truth: late Yeats and the body\"}, {\"start\": 65, \"title\": \"Angry old women and the late style\"}, {\"start\": 73, \"title\": \"Eva Gore-Booth and Con Markievicz: nostalgia and arson\"}, {\"start\": 125, \"title\": \"Fire and the resinous heart\"}, {\"start\": 140, \"title\": \"\\\"Vacillation\\\": soul and heart in debate\"}, {\"start\": 192, \"title\": \"Crazy Jane and the Bishop\"}, {\"start\": 233, \"title\": \"Two late views of art: Circus Animals and Lapis Lazuli\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 11063,
+ "output_tokens": 286,
+ "cost_usd": 0.047108,
+ "seconds": 4.197434902191162
+}

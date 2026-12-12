@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Planter's quote on punishing labor\"}, {\"start\": 7, \"title\": \"Course themes and lecture overview\"}, {\"start\": 15, \"title\": \"Lincoln's reelection and the Thirteenth Amendment\"}, {\"start\": 35, \"title\": \"Central questions and lecture plan\"}, {\"start\": 46, \"title\": \"Lincoln's Ten Percent Plan\"}, {\"start\": 54, \"title\": \"Johnson's Presidential Reconstruction\"}, {\"start\": 66, \"title\": \"Congress clashes with Johnson\"}, {\"start\": 79, \"title\": \"Radical Reconstruction and Black officeholding\"}, {\"start\": 99, \"title\": \"Conflicting meanings of freedom\"}, {\"start\": 127, \"title\": \"Black Codes\"}, {\"start\": 176, \"title\": \"Sharecropping\"}, {\"start\": 208, \"title\": \"Black land expectations and Field Order 15\"}, {\"start\": 216, \"title\": \"The Freedmen's Bureau\"}, {\"start\": 242, \"title\": \"Mixed record and Northern weariness\"}, {\"start\": 246, \"title\": \"White resistance and the Klan\"}, {\"start\": 256, \"title\": \"1876 election and the compromise\"}, {\"start\": 262, \"title\": \"Redemption\"}, {\"start\": 265, \"title\": \"Political culture in images\"}, {\"start\": 266, \"title\": \"1864 miscegenation cartoon\"}, {\"start\": 281, \"title\": \"Posters against the Freedmen's Bureau\"}, {\"start\": 290, \"title\": \"1866 Pennsylvania campaign ads\"}, {\"start\": 301, \"title\": \"1868 Seymour and Blair slogan\"}, {\"start\": 308, \"title\": \"Anti-carpetbagger posters\"}, {\"start\": 310, \"title\": \"Closing summary\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 13904,
+ "output_tokens": 3267,
+ "cost_usd": 0.0044141,
+ "seconds": 16.529696941375732
+}

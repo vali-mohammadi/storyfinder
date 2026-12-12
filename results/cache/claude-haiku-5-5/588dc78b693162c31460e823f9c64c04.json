@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction\"}, {\"start\": 7, \"title\": \"Early life and career\"}, {\"start\": 21, \"title\": \"Suramin and the autojector\"}, {\"start\": 26, \"title\": \"How the autojector works\"}, {\"start\": 32, \"title\": \"First experiments in 1926\"}, {\"start\": 39, \"title\": \"Further experiments\"}, {\"start\": 47, \"title\": \"The film\"}, {\"start\": 67, \"title\": \"Production and distribution\"}, {\"start\": 71, \"title\": \"Was the film staged?\"}, {\"start\": 87, \"title\": \"Aftermath\"}, {\"start\": 99, \"title\": \"Legacy and verdict\"}, {\"start\": 104, \"title\": \"Credits and links\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 6734,
+ "output_tokens": 2142,
+ "cost_usd": 0.0024176,
+ "seconds": 12.520901918411255
+}

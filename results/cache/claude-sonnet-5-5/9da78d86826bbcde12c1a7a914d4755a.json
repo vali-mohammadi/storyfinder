@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Lessons from Job for writing the final paper\"}, {\"start\": 8, \"title\": \"Presuppositions to set aside\"}, {\"start\": 24, \"title\": \"Interpreting the text and weighing narrator reliability\"}, {\"start\": 65, \"title\": \"Analyzing Jewish and Christian interpretations\"}, {\"start\": 76, \"title\": \"The Writings and canonical criticism\"}, {\"start\": 103, \"title\": \"Ecclesiastes: futility and cyclical time\"}, {\"start\": 138, \"title\": \"Wisdom, death, and the denial of divine justice\"}, {\"start\": 170, \"title\": \"Seizing joy and the pious epilogue\"}, {\"start\": 207, \"title\": \"Introduction to Psalms and Jane Eyre\"}, {\"start\": 239, \"title\": \"Origins, collections, and Davidic attribution of Psalms\"}, {\"start\": 292, \"title\": \"Form criticism and hymns of praise and trust\"}, {\"start\": 340, \"title\": \"Divine kingship and royal psalms\"}, {\"start\": 374, \"title\": \"Psalms of lament and petition\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 18100,
+ "output_tokens": 383,
+ "cost_usd": 0.076226,
+ "seconds": 4.643198013305664
+}

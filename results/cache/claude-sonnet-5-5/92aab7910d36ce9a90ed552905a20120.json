@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Welcome and introduction\"}, {\"start\": 12, \"title\": \"Software culture vs. finance culture\"}, {\"start\": 41, \"title\": \"Money as software\"}, {\"start\": 51, \"title\": \"Overconfidence across domains and the love of programming\"}, {\"start\": 67, \"title\": \"Software engineering as an immature discipline\"}, {\"start\": 88, \"title\": \"Proofs versus rapid iteration\"}, {\"start\": 99, \"title\": \"Satoshi's code and consensus-critical bugs\"}, {\"start\": 115, \"title\": \"Bitcoin's off-by-one and multisig bugs\"}, {\"start\": 146, \"title\": \"The straitjacket of consensus\"}, {\"start\": 159, \"title\": \"Option one: move slow (Bitcoin)\"}, {\"start\": 170, \"title\": \"Option two: forced change (Ethereum)\"}, {\"start\": 198, \"title\": \"Option three: Lightning and conclusion\"}, {\"start\": 208, \"title\": \"Outro\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 8167,
+ "output_tokens": 345,
+ "cost_usd": 0.036114,
+ "seconds": 4.210522890090942
+}

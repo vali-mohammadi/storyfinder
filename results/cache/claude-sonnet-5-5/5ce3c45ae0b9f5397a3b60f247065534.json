@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"How culture changes as Bitcoin goes mainstream\"}, {\"start\": 32, \"title\": \"Promoting adoption: be humble and educate\"}, {\"start\": 97, \"title\": \"Measuring success and warning signs\"}, {\"start\": 123, \"title\": \"How to help newcomers get started\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5492,
+ "output_tokens": 117,
+ "cost_usd": 0.023134000000000002,
+ "seconds": 2.821337938308716
+}

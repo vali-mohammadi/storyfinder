@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Deuteronomist: idolatry and the king\"}, {\"start\": 4, \"title\": \"Delayed punishment and historical anomalies\"}, {\"start\": 13, \"title\": \"Judah's kings and Josiah's reform\"}, {\"start\": 30, \"title\": \"Defeat as God's punishment, not his defeat\"}, {\"start\": 40, \"title\": \"Reading 2 Kings 17\"}, {\"start\": 61, \"title\": \"Prophets offer another answer to the crisis\"}, {\"start\": 63, \"title\": \"Former and Latter Prophets\"}, {\"start\": 79, \"title\": \"Ecstatic prophecy in the Ancient Near East\"}, {\"start\": 94, \"title\": \"Apostolic prophets and the call narrative\"}, {\"start\": 118, \"title\": \"Prophecy distinct from divination\"}, {\"start\": 146, \"title\": \"Women prophets\"}, {\"start\": 154, \"title\": \"Prophecy and kingship\"}, {\"start\": 187, \"title\": \"Roles prophets play in the narratives\"}, {\"start\": 189, \"title\": \"Micaiah and the court prophets\"}, {\"start\": 264, \"title\": \"Prophets as God's zealots\"}, {\"start\": 277, \"title\": \"Elijah and the Baal cult\"}, {\"start\": 301, \"title\": \"Contest on Mount Carmel\"}, {\"start\": 348, \"title\": \"Elijah at Horeb\"}, {\"start\": 383, \"title\": \"Elijah's successor Elisha\"}, {\"start\": 398, \"title\": \"Prophets as miracle workers\"}, {\"start\": 407, \"title\": \"Prophets as the king's conscience\"}, {\"start\": 448, \"title\": \"Classical prophets and four crises\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 18655,
+ "output_tokens": 4048,
+ "cost_usd": 0.005754800000000001,
+ "seconds": 18.725447177886963
+}

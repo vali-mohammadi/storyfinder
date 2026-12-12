@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction to RF spread spectrum\"}, {\"start\": 3, \"title\": \"RF spectrum and frequency assessment\"}, {\"start\": 13, \"title\": \"Electromagnetic interference and a real-world example\"}, {\"start\": 28, \"title\": \"Spread spectrum basics\"}, {\"start\": 34, \"title\": \"Frequency hopping spread spectrum (FHSS)\"}, {\"start\": 37, \"title\": \"Direct sequence spread spectrum (DSSS)\"}, {\"start\": 41, \"title\": \"Orthogonal frequency division multiplexing (OFDM)\"}, {\"start\": 43, \"title\": \"Closing\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2694,
+ "output_tokens": 233,
+ "cost_usd": 0.013101999999999999,
+ "seconds": 3.3074371814727783
+}

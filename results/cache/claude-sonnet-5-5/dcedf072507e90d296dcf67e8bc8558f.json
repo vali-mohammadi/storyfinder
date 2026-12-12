@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Cold open: the crush on stairway 13\"}, {\"start\": 10, \"title\": \"Ibrox's early history and stadium development\"}, {\"start\": 26, \"title\": \"Stairway 13 and 1960s crushes\"}, {\"start\": 39, \"title\": \"The 1971 disaster unfolds\"}, {\"start\": 57, \"title\": \"Inquiries, legal rulings and aftermath\"}, {\"start\": 73, \"title\": \"Channel outro and sources\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 4973,
+ "output_tokens": 172,
+ "cost_usd": 0.021608,
+ "seconds": 3.2402307987213135
+}

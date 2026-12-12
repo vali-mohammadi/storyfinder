@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Will bitcoin be just digital gold?\"}, {\"start\": 28, \"title\": \"Mainstream adoption and a world of many currencies\"}, {\"start\": 49, \"title\": \"The buffet analogy: why pick one currency\"}, {\"start\": 76, \"title\": \"Fragile vs robust systems and personal choice\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3816,
+ "output_tokens": 125,
+ "cost_usd": 0.01651,
+ "seconds": 3.1506052017211914
+}

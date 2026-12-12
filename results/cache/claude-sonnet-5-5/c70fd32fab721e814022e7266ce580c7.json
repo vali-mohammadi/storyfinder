@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"VeriBlock's share of bitcoin transactions and fee market impact\"}, {\"start\": 5, \"title\": \"Valid vs. spam transactions: protocol rules or market\"}, {\"start\": 18, \"title\": \"How the fee market prices block space\"}, {\"start\": 28, \"title\": \"Personal experience with low fees on Bitcoin and Lightning\"}, {\"start\": 38, \"title\": \"Alternatives to a fee market and why they are worse\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2704,
+ "output_tokens": 168,
+ "cost_usd": 0.012492,
+ "seconds": 3.4384560585021973
+}

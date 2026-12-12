@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Deuteronomist's theory of delayed punishment\"}, {\"start\": 30, \"title\": \"2 Kings 17 and the meaning of defeat\"}, {\"start\": 61, \"title\": \"Former and Latter Prophets: introducing prophecy\"}, {\"start\": 79, \"title\": \"Ecstatic, apostolic prophecy and divination\"}, {\"start\": 146, \"title\": \"Women prophets and prophecy's tie to kingship\"}, {\"start\": 187, \"title\": \"Micaiah and the court prophet yes-men\"}, {\"start\": 264, \"title\": \"Elijah and the contest with Baal's prophets\"}, {\"start\": 342, \"title\": \"Elijah at Sinai and the still small voice\"}, {\"start\": 383, \"title\": \"Elisha: kingmaker and miracle worker\"}, {\"start\": 407, \"title\": \"Nathan and Elijah as the king's conscience\"}, {\"start\": 448, \"title\": \"Overview of classical prophets and four crises\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 18638,
+ "output_tokens": 342,
+ "cost_usd": 0.077968,
+ "seconds": 4.928092956542969
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Yeats on magic and evoking spirits\"}, {\"start\": 19, \"title\": \"The poet as type, not man\"}, {\"start\": 34, \"title\": \"Embodied truth and knowledge\"}, {\"start\": 55, \"title\": \"Late Yeats: age, body and joy\"}, {\"start\": 66, \"title\": \"Style: the speech of the wild old woman\"}, {\"start\": 73, \"title\": \"In Memory of Eva Gore-Booth and Con Markievicz\"}, {\"start\": 126, \"title\": \"Fire and the resinous heart\"}, {\"start\": 140, \"title\": \"Vacillation\"}, {\"start\": 193, \"title\": \"Crazy Jane and the Bishop\"}, {\"start\": 234, \"title\": \"Art in Circus Animals' Desertion and Lapis Lazuli\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 11038,
+ "output_tokens": 2972,
+ "cost_usd": 0.0036934000000000003,
+ "seconds": 16.080317974090576
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction\"}, {\"start\": 4, \"title\": \"The nearest-point distance problem\"}, {\"start\": 12, \"title\": \"Voronoi tessellation\"}, {\"start\": 20, \"title\": \"Delaunay triangulation and libraries\"}, {\"start\": 24, \"title\": \"Wang and Tan's image-processing algorithm\"}, {\"start\": 26, \"title\": \"Which points matter within a row\"}, {\"start\": 39, \"title\": \"Stack-based row procedure\"}, {\"start\": 58, \"title\": \"Linear-time performance\"}, {\"start\": 64, \"title\": \"Exact bisector intersection formula\"}, {\"start\": 87, \"title\": \"Parallel two-pass implementation\"}, {\"start\": 97, \"title\": \"Next step: counting coins\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5117,
+ "output_tokens": 1248,
+ "cost_usd": 0.0016472000000000001,
+ "seconds": 7.62495493888855
+}

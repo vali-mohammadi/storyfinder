@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction to the Vinca accident\"}, {\"start\": 4, \"title\": \"Background: a politically charged nuclear project\"}, {\"start\": 15, \"title\": \"The reactor: an experimental design\"}, {\"start\": 29, \"title\": \"The accident on 15 October 1958\"}, {\"start\": 44, \"title\": \"Treatment in Paris and bone marrow grafts\"}, {\"start\": 57, \"title\": \"Estimated doses and radiation exposure\"}, {\"start\": 62, \"title\": \"The Vinca dosimetric study\"}, {\"start\": 77, \"title\": \"Results and the value of international cooperation\"}, {\"start\": 84, \"title\": \"Disaster and legacy ratings\"}, {\"start\": 86, \"title\": \"Outro and credits\"}, {\"start\": 93, \"title\": \"Sources\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5626,
+ "output_tokens": 282,
+ "cost_usd": 0.02532,
+ "seconds": 3.7974259853363037
+}

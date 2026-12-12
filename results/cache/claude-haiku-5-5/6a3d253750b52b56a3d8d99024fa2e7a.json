@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Crypto gentrification and banks' blockchain push\"}, {\"start\": 24, \"title\": \"Singapore meetup: the developer who found Bitcoin via Bank of America\"}, {\"start\": 64, \"title\": \"Why tech giants invest in private blockchains\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5472,
+ "output_tokens": 780,
+ "cost_usd": 0.0014842000000000002,
+ "seconds": 6.617776870727539
+}

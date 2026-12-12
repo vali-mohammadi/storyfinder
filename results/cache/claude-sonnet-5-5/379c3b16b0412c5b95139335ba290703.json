@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"How culture changes as Bitcoin spreads\"}, {\"start\": 32, \"title\": \"Promoting adoption: humility and education\"}, {\"start\": 97, \"title\": \"Measuring success and warning signs\"}, {\"start\": 123, \"title\": \"Helping newcomers get started in Bitcoin\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5537,
+ "output_tokens": 119,
+ "cost_usd": 0.023334,
+ "seconds": 2.752094268798828
+}

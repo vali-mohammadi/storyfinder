@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Intro and passwd lookup functions\"}, {\"start\": 10, \"title\": \"Extra BSD passwd fields\"}, {\"start\": 11, \"title\": \"Why password hashes are hidden\"}, {\"start\": 26, \"title\": \"Iterating over the passwd database\"}, {\"start\": 31, \"title\": \"Demo program for passwd lookups\"}, {\"start\": 36, \"title\": \"Running the lookup demo\"}, {\"start\": 44, \"title\": \"Password field and euid\"}, {\"start\": 55, \"title\": \"The group file and newgrp\"}, {\"start\": 79, \"title\": \"Group lookup functions\"}, {\"start\": 86, \"title\": \"Implementing the groups command\"}, {\"start\": 102, \"title\": \"The id command and groups\"}, {\"start\": 107, \"title\": \"Pattern for system databases\"}, {\"start\": 111, \"title\": \"Recap\"}, {\"start\": 118, \"title\": \"Outro\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5324,
+ "output_tokens": 1414,
+ "cost_usd": 0.0017716,
+ "seconds": 8.436446905136108
+}

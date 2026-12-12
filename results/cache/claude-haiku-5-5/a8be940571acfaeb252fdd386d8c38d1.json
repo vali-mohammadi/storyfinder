@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Opening remarks and greetings\"}, {\"start\": 12, \"title\": \"Culture gap between software and finance\"}, {\"start\": 51, \"title\": \"Why financial software is hard to build\"}, {\"start\": 60, \"title\": \"Love of programming and control\"}, {\"start\": 67, \"title\": \"Software engineering is not yet a science\"}, {\"start\": 88, \"title\": \"Two ways to make software reliable\"}, {\"start\": 98, \"title\": \"Satoshi's paper versus Bitcoin's software\"}, {\"start\": 107, \"title\": \"Consensus-critical systems\"}, {\"start\": 115, \"title\": \"Off-by-one and multisig bugs that stay\"}, {\"start\": 146, \"title\": \"Bugs as barnacles and the straitjacket of consensus\"}, {\"start\": 159, \"title\": \"Three approaches to moving fast\"}, {\"start\": 161, \"title\": \"Bitcoin's move-slow approach\"}, {\"start\": 170, \"title\": \"Ethereum's hard fork approach\"}, {\"start\": 189, \"title\": \"Breaking things and culture\"}, {\"start\": 198, \"title\": \"Lightning as a layer above\"}, {\"start\": 206, \"title\": \"Closing and thanks\"}, {\"start\": 208, \"title\": \"Outro and support request\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 8194,
+ "output_tokens": 2238,
+ "cost_usd": 0.0027576,
+ "seconds": 11.732570171356201
+}

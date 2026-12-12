@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Cold open: the Robbers Cave camp\"}, {\"start\": 13, \"title\": \"Muzafer Sherif's background\"}, {\"start\": 41, \"title\": \"Earlier ingroup experiments (1949, 1953)\"}, {\"start\": 66, \"title\": \"Recruiting the 22 boys and planning the study\"}, {\"start\": 89, \"title\": \"Stage 1: ingroup formation\"}, {\"start\": 107, \"title\": \"Stage 2: friction and tournament\"}, {\"start\": 144, \"title\": \"Stage 3: integration and common goals\"}, {\"start\": 169, \"title\": \"Sherif's conclusions and realistic conflict theory\"}, {\"start\": 180, \"title\": \"Criticism of the study\"}, {\"start\": 198, \"title\": \"Ethical rating and outro\"}, {\"start\": 207, \"title\": \"Summary blurb and sources\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 10991,
+ "output_tokens": 304,
+ "cost_usd": 0.047,
+ "seconds": 4.206467151641846
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction: a controversial wreck removed\"}, {\"start\": 6, \"title\": \"Background: building the New Carissa\"}, {\"start\": 11, \"title\": \"Ownership, flag of convenience and insurance\"}, {\"start\": 22, \"title\": \"Storm and grounding off Coos Bay\"}, {\"start\": 36, \"title\": \"Delayed rescue and salvage attempts\"}, {\"start\": 57, \"title\": \"Burning the ship and breakup\"}, {\"start\": 67, \"title\": \"Fate of the bow section\"}, {\"start\": 72, \"title\": \"Blame and lawsuits\"}, {\"start\": 83, \"title\": \"Crew investigation and outcome\"}, {\"start\": 88, \"title\": \"Removal of the stern and death toll\"}, {\"start\": 97, \"title\": \"Rating and outro\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 6115,
+ "output_tokens": 285,
+ "cost_usd": 0.027306,
+ "seconds": 3.9473278522491455
+}

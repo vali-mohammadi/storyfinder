@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction\"}, {\"start\": 5, \"title\": \"read(2) semantics\"}, {\"start\": 25, \"title\": \"write(2) semantics\"}, {\"start\": 39, \"title\": \"Example: rwex.c with and without O_APPEND\"}, {\"start\": 82, \"title\": \"lseek(2) and the cassette tape analogy\"}, {\"start\": 98, \"title\": \"Odd seeks: negative, zero, past the end\"}, {\"start\": 109, \"title\": \"Example: checking if a descriptor is seekable\"}, {\"start\": 127, \"title\": \"Sparse files and holes\"}, {\"start\": 170, \"title\": \"Sparse files on macOS, Linux and NFS\"}, {\"start\": 207, \"title\": \"Sparse file summary\"}, {\"start\": 214, \"title\": \"I/O efficiency and buffer size hypothesis\"}, {\"start\": 227, \"title\": \"Benchmark setup\"}, {\"start\": 237, \"title\": \"Benchmark results\"}, {\"start\": 247, \"title\": \"File system block size and stat(1)\"}, {\"start\": 260, \"title\": \"Wrap-up\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 9774,
+ "output_tokens": 380,
+ "cost_usd": 0.042892,
+ "seconds": 4.390531778335571
+}

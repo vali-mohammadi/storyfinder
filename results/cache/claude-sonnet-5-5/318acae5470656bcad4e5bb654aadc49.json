@@ -1,0 +1,8 @@
+{
+ "text": "{\"boundaries\": [{\"candidate\": 9, \"start\": 10}, {\"candidate\": 42, \"start\": 42}, {\"candidate\": 71, \"start\": 71}, {\"candidate\": 88, \"start\": 91}, {\"candidate\": 101, \"start\": 101}, {\"candidate\": 154, \"start\": 154}, {\"candidate\": 165, \"start\": 165}, {\"candidate\": 180, \"start\": 180}, {\"candidate\": 203, \"start\": 203}, {\"candidate\": 220, \"start\": 220}, {\"candidate\": 252, \"start\": 252}, {\"candidate\": 294, \"start\": 294}, {\"candidate\": 346, \"start\": 346}, {\"candidate\": 399, \"start\": 401}, {\"candidate\": 441, \"start\": 441}, {\"candidate\": 462, \"start\": 462}, {\"candidate\": 511, \"start\": 511}, {\"candidate\": 537, \"start\": 537}, {\"candidate\": 554, \"start\": 554}, {\"candidate\": 614, \"start\": 616}, {\"candidate\": 623, \"start\": 623}, {\"candidate\": 659, \"start\": 659}, {\"candidate\": 686, \"start\": 686}, {\"candidate\": 722, \"start\": 722}, {\"candidate\": 732, \"start\": 732}, {\"candidate\": 792, \"start\": 792}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 12221,
+ "output_tokens": 427,
+ "cost_usd": 0.05315,
+ "seconds": 4.29569411277771
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"The book and its aims\"}, {\"start\": 12, \"title\": \"Meaning of 'sickness unto death'\"}, {\"start\": 24, \"title\": \"Part I: the self as relation\"}, {\"start\": 38, \"title\": \"The self in relation to God\"}, {\"start\": 51, \"title\": \"Despair as failure to make oneself\"}, {\"start\": 56, \"title\": \"Three kinds of despair\"}, {\"start\": 59, \"title\": \"Polarities of despair\"}, {\"start\": 70, \"title\": \"The self as spirit and healthy despair\"}, {\"start\": 80, \"title\": \"Part II: despair is sin\"}, {\"start\": 88, \"title\": \"The final paragraph as summary\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4415,
+ "output_tokens": 1045,
+ "cost_usd": 0.0014053,
+ "seconds": 6.281644105911255
+}

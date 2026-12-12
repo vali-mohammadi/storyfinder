@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Reading Owen's \\\"Dulce et Decorum Est\\\"\"}, {\"start\": 11, \"title\": \"Irony and Owen's reception\"}, {\"start\": 22, \"title\": \"Why teach this simple poem now\"}, {\"start\": 36, \"title\": \"The war's place in modern poetry\"}, {\"start\": 60, \"title\": \"Hardy's \\\"Channel Firing\\\"\"}, {\"start\": 111, \"title\": \"Hardy's other war poems\"}, {\"start\": 134, \"title\": \"Edward Thomas and Frost\"}, {\"start\": 142, \"title\": \"Thomas's \\\"Adlestrop\\\"\"}, {\"start\": 173, \"title\": \"Sassoon's \\\"Blighters\\\"\"}, {\"start\": 185, \"title\": \"Rosenberg's \\\"Louse Hunting\\\"\"}, {\"start\": 213, \"title\": \"Owen's \\\"Strange Meeting\\\"\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 11347,
+ "output_tokens": 307,
+ "cost_usd": 0.048454,
+ "seconds": 4.830916166305542
+}

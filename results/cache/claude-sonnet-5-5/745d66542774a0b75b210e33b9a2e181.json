@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Ethereum's four stages and Metropolis\"}, {\"start\": 9, \"title\": \"Why Metropolis was delayed\"}, {\"start\": 12, \"title\": \"Byzantium: zk-SNARKs for privacy\"}, {\"start\": 17, \"title\": \"Move to proof-of-stake with Casper\"}, {\"start\": 29, \"title\": \"Defusing the difficulty bomb\"}, {\"start\": 36, \"title\": \"Account abstraction\"}, {\"start\": 43, \"title\": \"Intermediary contracts paying for gas\"}, {\"start\": 50, \"title\": \"Remaining changes and Constantinople\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3260,
+ "output_tokens": 223,
+ "cost_usd": 0.015266,
+ "seconds": 3.1264424324035645
+}

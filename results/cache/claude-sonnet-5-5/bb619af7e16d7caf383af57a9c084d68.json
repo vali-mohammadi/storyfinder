@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Question on Bitcoin vs Ethereum antagonism\"}, {\"start\": 10, \"title\": \"Tribalism and the cycle of forks\"}, {\"start\": 39, \"title\": \"Outsiders see us all as weirdos\"}, {\"start\": 66, \"title\": \"Store of value vs medium of exchange schisms\"}, {\"start\": 72, \"title\": \"Church schisms analogy\"}, {\"start\": 85, \"title\": \"Don't play the doctrinal games\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 4199,
+ "output_tokens": 174,
+ "cost_usd": 0.018532,
+ "seconds": 3.6643106937408447
+}

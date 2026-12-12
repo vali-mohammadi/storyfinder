@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Assignment and happy poets\"}, {\"start\": 10, \"title\": \"Stevens as comic, romantic, meta-poet\"}, {\"start\": 34, \"title\": \"Poetry as redemption, Stevens and Crane vs. Eliot\"}, {\"start\": 55, \"title\": \"\\\"Sunday Morning\\\": the end of the Christian era\"}, {\"start\": 71, \"title\": \"The peignoir, the feminine, and Stevens's divided life\"}, {\"start\": 103, \"title\": \"Paradise on earth must include death\"}, {\"start\": 154, \"title\": \"\\\"The Poems of Our Climate\\\": the imperfect is our paradise\"}, {\"start\": 196, \"title\": \"\\\"The Man on the Dump\\\": clich\u00e9, renewal, and belief\"}, {\"start\": 237, \"title\": \"\\\"The the\\\": truth as linguistic construction\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 11421,
+ "output_tokens": 297,
+ "cost_usd": 0.04865,
+ "seconds": 3.9529857635498047
+}

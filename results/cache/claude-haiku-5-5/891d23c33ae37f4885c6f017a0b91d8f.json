@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Israelites, not Israelis\"}, {\"start\": 26, \"title\": \"Tribes as an early alliance\"}, {\"start\": 62, \"title\": \"Overview of the Book of Judges\"}, {\"start\": 81, \"title\": \"The major judges and their stories\"}, {\"start\": 101, \"title\": \"The Deuteronomistic framework\"}, {\"start\": 136, \"title\": \"Pre-Deuteronomistic folktales\"}, {\"start\": 158, \"title\": \"The office of judge\"}, {\"start\": 181, \"title\": \"Ambivalence about kingship in Judges\"}, {\"start\": 194, \"title\": \"Decline and the demand for a king\"}, {\"start\": 224, \"title\": \"Transition to the Book of Samuel\"}, {\"start\": 231, \"title\": \"Hannah, Shiloh and Israel's crises\"}, {\"start\": 255, \"title\": \"Samuel as transitional leader\"}, {\"start\": 279, \"title\": \"Multiple sources in 1 Samuel\"}, {\"start\": 293, \"title\": \"Anti- and pro-monarchic passages\"}, {\"start\": 323, \"title\": \"Saul's appointment\"}, {\"start\": 339, \"title\": \"Controversy over Saul\"}, {\"start\": 351, \"title\": \"Saul's decline\"}, {\"start\": 377, \"title\": \"David as victim and Saul's lament\"}, {\"start\": 395, \"title\": \"David's story as narrative\"}, {\"start\": 414, \"title\": \"Three accounts of David's rise\"}, {\"start\": 425, \"title\": \"David's empire and power vacuum\"}, {\"start\": 436, \"title\": \"Nathan's promise and the Davidic covenant\"}, {\"start\": 452, \"title\": \"Messiah and Davidic hope\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 17770,
+ "output_tokens": 2769,
+ "cost_usd": 0.0049383,
+ "seconds": 14.249037742614746
+}

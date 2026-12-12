@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Opening and rejecting regulatory legitimacy\"}, {\"start\": 19, \"title\": \"Charity and the other six billion\"}, {\"start\": 38, \"title\": \"Charity successes in the crypto community\"}, {\"start\": 52, \"title\": \"Remittances and the $75 billion in fees\"}, {\"start\": 74, \"title\": \"Altcoins and the end of monopoly currency\"}, {\"start\": 91, \"title\": \"Value from use: the dog coin and the eggs\"}, {\"start\": 121, \"title\": \"Adoption over sovereignty\"}, {\"start\": 134, \"title\": \"Poll: how many currencies in a decade?\"}, {\"start\": 146, \"title\": \"Currency as a language: children invent it\"}, {\"start\": 165, \"title\": \"Everyone can create coins, most with no monetary value\"}, {\"start\": 183, \"title\": \"Separating value from authority\"}, {\"start\": 195, \"title\": \"Currencies rising and fading, closing\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 7039,
+ "output_tokens": 329,
+ "cost_usd": 0.031442,
+ "seconds": 4.386620998382568
+}

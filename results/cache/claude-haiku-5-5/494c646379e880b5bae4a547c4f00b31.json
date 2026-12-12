@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"How culture adapts as Bitcoin spreads\"}, {\"start\": 32, \"title\": \"Colorado community welcome\"}, {\"start\": 43, \"title\": \"Promoting adoption responsibly\"}, {\"start\": 97, \"title\": \"Signs of success and warning signs\"}, {\"start\": 123, \"title\": \"Helping newcomers get started\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5511,
+ "output_tokens": 1223,
+ "cost_usd": 0.0017135,
+ "seconds": 8.730663776397705
+}

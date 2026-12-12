@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Intro and the crash teaser\"}, {\"start\": 12, \"title\": \"Background: jet fighters and the DH110 design\"}, {\"start\": 30, \"title\": \"The Farnborough airshow and the 1952 show\"}, {\"start\": 43, \"title\": \"The disaster unfolds\"}, {\"start\": 66, \"title\": \"The investigation and cause\"}, {\"start\": 81, \"title\": \"Aftermath and legacy\"}, {\"start\": 87, \"title\": \"Outro and channel credits\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5114,
+ "output_tokens": 181,
+ "cost_usd": 0.022262,
+ "seconds": 3.1713361740112305
+}

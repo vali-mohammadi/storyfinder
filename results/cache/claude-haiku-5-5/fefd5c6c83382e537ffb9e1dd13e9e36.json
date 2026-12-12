@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Public assumption and open puzzle\"}, {\"start\": 2, \"title\": \"Research question and setting\"}, {\"start\": 6, \"title\": \"Data sources\"}, {\"start\": 9, \"title\": \"Livestock as a proxy for meat availability\"}, {\"start\": 14, \"title\": \"Difference-in-differences design\"}, {\"start\": 20, \"title\": \"Main findings and gender differences\"}, {\"start\": 25, \"title\": \"Compensatory parental investment\"}, {\"start\": 29, \"title\": \"Health consequences of overconsumption\"}, {\"start\": 31, \"title\": \"Evidence for a behavioral mechanism\"}, {\"start\": 36, \"title\": \"Next generation\"}, {\"start\": 38, \"title\": \"Theoretical model\"}, {\"start\": 40, \"title\": \"Contributions to the literature\"}, {\"start\": 46, \"title\": \"Policy implications\"}, {\"start\": 48, \"title\": \"Avenues for future research\"}, {\"start\": 51, \"title\": \"Conclusion\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3257,
+ "output_tokens": 1049,
+ "cost_usd": 0.0011757,
+ "seconds": 7.11420202255249
+}

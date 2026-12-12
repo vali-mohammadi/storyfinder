@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Assignments and course logistics\"}, {\"start\": 12, \"title\": \"Yeats's career and the clich\u00e9 story\"}, {\"start\": 17, \"title\": \"Yeats as King Goll: costume and myth-making\"}, {\"start\": 53, \"title\": \"Song, sound, and the contrast with Frost\"}, {\"start\": 76, \"title\": \"The Wind Among the Reeds and \\\"Wandering Aengus\\\"\"}, {\"start\": 108, \"title\": \"Occult symbols and the aesthete\"}, {\"start\": 126, \"title\": \"Pound and the turn to Responsibilities\"}, {\"start\": 146, \"title\": \"\\\"A Coat\\\": throwing off the costume\"}, {\"start\": 168, \"title\": \"\\\"The Fisherman\\\" and cold passion\"}, {\"start\": 195, \"title\": \"Continuity with early Yeats and the peasant ideal\"}, {\"start\": 210, \"title\": \"Robert Gregory elegy and the road to 1916\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 10922,
+ "output_tokens": 331,
+ "cost_usd": 0.046993999999999994,
+ "seconds": 4.096901893615723
+}

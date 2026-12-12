@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Intro: where is main defined?\"}, {\"start\": 5, \"title\": \"What the C standard says about main\"}, {\"start\": 13, \"title\": \"Kernel startup and argc/argv\"}, {\"start\": 18, \"title\": \"Observing the address of main\"}, {\"start\": 25, \"title\": \"Checking the ELF entry point\"}, {\"start\": 29, \"title\": \"Stepping through startup in the debugger\"}, {\"start\": 49, \"title\": \"Finding _start in the source tree\"}, {\"start\": 63, \"title\": \"Alternate entry point and segfault\"}, {\"start\": 89, \"title\": \"Avoiding the segfault by calling exit\"}, {\"start\": 105, \"title\": \"Summary\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4987,
+ "output_tokens": 1140,
+ "cost_usd": 0.0015672,
+ "seconds": 7.160536050796509
+}

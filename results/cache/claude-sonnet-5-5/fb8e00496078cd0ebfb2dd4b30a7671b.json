@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Israelite kingship and royal ideology\"}, {\"start\": 18, \"title\": \"David's achievements and Jerusalem\"}, {\"start\": 38, \"title\": \"The court history and David's flaws\"}, {\"start\": 83, \"title\": \"The books of Kings and their sources\"}, {\"start\": 96, \"title\": \"Resolved crises and the cost of monarchy\"}, {\"start\": 114, \"title\": \"Covenant theology vs. royal ideology\"}, {\"start\": 160, \"title\": \"Solomon's reign and its archaeology\"}, {\"start\": 188, \"title\": \"Solomon's wisdom, temple, and Zion as cosmic mountain\"}, {\"start\": 214, \"title\": \"Solomon's flaws: foreign worship and taxation\"}, {\"start\": 234, \"title\": \"Timeline of the divided kingdoms\"}, {\"start\": 248, \"title\": \"The northern kingdom of Israel and its fall\"}, {\"start\": 300, \"title\": \"The southern kingdom of Judah and its fall\"}, {\"start\": 314, \"title\": \"Redaction criticism and the Deuteronomistic School\"}, {\"start\": 344, \"title\": \"Deuteronomistic response to the exile\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 17944,
+ "output_tokens": 409,
+ "cost_usd": 0.075862,
+ "seconds": 4.396475076675415
+}

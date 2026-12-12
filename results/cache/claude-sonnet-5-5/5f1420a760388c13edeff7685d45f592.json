@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Another Time and Auden's repertoire of forms\"}, {\"start\": 16, \"title\": \"Perspectivism and Journey to a War photographs\"}, {\"start\": 31, \"title\": \"\\\"Mus\u00e9e des Beaux Arts\\\" and suffering's position\"}, {\"start\": 54, \"title\": \"Brueghel's Icarus and the ploughman\"}, {\"start\": 73, \"title\": \"Move to America and Yeats's death\"}, {\"start\": 80, \"title\": \"\\\"In Memory of W.B. Yeats\\\": poetry's place in society\"}, {\"start\": 100, \"title\": \"\\\"Poetry makes nothing happen: it survives\\\"\"}, {\"start\": 127, \"title\": \"Ceremonial quatrains: praise and the poet's descent\"}, {\"start\": 153, \"title\": \"\\\"In Memory of Sigmund Freud\\\"\"}, {\"start\": 197, \"title\": \"\\\"In Praise of Limestone\\\" and closing\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 11217,
+ "output_tokens": 324,
+ "cost_usd": 0.048103999999999994,
+ "seconds": 5.2010931968688965
+}

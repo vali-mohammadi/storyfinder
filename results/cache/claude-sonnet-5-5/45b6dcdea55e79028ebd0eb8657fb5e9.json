@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Ethereum's four stages: Frontier to Serenity\"}, {\"start\": 9, \"title\": \"Why Metropolis was delayed\"}, {\"start\": 12, \"title\": \"Metropolis structure: Byzantium and Constantinople\"}, {\"start\": 14, \"title\": \"zk-SNARKs for private transactions\"}, {\"start\": 17, \"title\": \"Moving from proof-of-work to proof-of-stake (Casper)\"}, {\"start\": 29, \"title\": \"Defusing the difficulty bomb\"}, {\"start\": 36, \"title\": \"Account abstraction\"}, {\"start\": 43, \"title\": \"Intermediary contracts paying for gas\"}, {\"start\": 50, \"title\": \"Summary: Byzantium is still in flux\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3210,
+ "output_tokens": 266,
+ "cost_usd": 0.015496,
+ "seconds": 3.5360801219940186
+}

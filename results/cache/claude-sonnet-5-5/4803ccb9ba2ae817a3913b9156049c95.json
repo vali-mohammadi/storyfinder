@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Douglass's 'What to the Slave Is the Fourth of July' excerpt\"}, {\"start\": 21, \"title\": \"Course introduction: citizenship and what it means to be American\"}, {\"start\": 41, \"title\": \"Minuteman Park memory and the headstone\"}, {\"start\": 99, \"title\": \"The story of John Jack and Concord\"}, {\"start\": 144, \"title\": \"Freedom and slavery intertwined; Ellison\"}, {\"start\": 155, \"title\": \"Confederate scrip and national myths\"}, {\"start\": 177, \"title\": \"Forms of history: political, social, cultural\"}, {\"start\": 200, \"title\": \"Relevance today: flags and Obama's election\"}, {\"start\": 235, \"title\": \"Calhoun College and Confederate scrip at Yale\"}, {\"start\": 265, \"title\": \"Gone with the Wind ball and Trethewey's poem\"}, {\"start\": 304, \"title\": \"Local history and obligation to learn it\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 10894,
+ "output_tokens": 336,
+ "cost_usd": 0.046932,
+ "seconds": 4.432766914367676
+}

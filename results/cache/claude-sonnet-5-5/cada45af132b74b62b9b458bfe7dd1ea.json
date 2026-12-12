@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\":[{\"start\":0,\"title\":\"Can a fair currency exist without mining?\"},{\"start\":5,\"title\":\"Energy consumption vs. polluting generation\"},{\"start\":22,\"title\":\"Christmas lights and other energy uses\"},{\"start\":35,\"title\":\"Who decides what energy use is good?\"},{\"start\":46,\"title\":\"Mining as a driver for solar buildout\"},{\"start\":63,\"title\":\"Flawed extrapolations and the internet precedent\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3614,
+ "output_tokens": 162,
+ "cost_usd": 0.016072,
+ "seconds": 3.4737730026245117
+}

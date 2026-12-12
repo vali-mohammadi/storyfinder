@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Opening: Seattle crypto-winter vs. sold-out summer\"}, {\"start\": 18, \"title\": \"Bubble cycles and who really needs crypto\"}, {\"start\": 46, \"title\": \"What does success look like for your company?\"}, {\"start\": 65, \"title\": \"Outsiders bring the zero-sum assumption\"}, {\"start\": 82, \"title\": \"Free markets vs. monopoly-seeking capitalism\"}, {\"start\": 95, \"title\": \"Zero-sum thinking infecting crypto: closed code and maximalism\"}, {\"start\": 117, \"title\": \"Open source and the creative commons\"}, {\"start\": 133, \"title\": \"Welcoming newcomers, even shitcoin buyers\"}, {\"start\": 155, \"title\": \"Sharing knowledge and giving away books\"}, {\"start\": 185, \"title\": \"Investors, 'professionals' and the pressure to sell out\"}, {\"start\": 201, \"title\": \"Amateurs as lovers of the craft\"}, {\"start\": 213, \"title\": \"Principles as competitive differentiator\"}, {\"start\": 236, \"title\": \"Closing: a creative commons for the future\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 7332,
+ "output_tokens": 394,
+ "cost_usd": 0.033264,
+ "seconds": 4.5737810134887695
+}

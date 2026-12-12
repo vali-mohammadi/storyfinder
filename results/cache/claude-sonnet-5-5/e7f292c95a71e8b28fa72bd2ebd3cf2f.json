@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction: where is 'main' defined?\"}, {\"start\": 5, \"title\": \"What the C standard says about main\"}, {\"start\": 13, \"title\": \"Kernel startup routine and argc/argv\"}, {\"start\": 18, \"title\": \"Finding the entry point with readelf\"}, {\"start\": 29, \"title\": \"Stepping through startup in the debugger\"}, {\"start\": 49, \"title\": \"crt0 and ___start in the source tree\"}, {\"start\": 62, \"title\": \"Circumventing main with a custom entry point\"}, {\"start\": 72, \"title\": \"Why the alternate entry point segfaults\"}, {\"start\": 89, \"title\": \"Calling exit to avoid the crash\"}, {\"start\": 105, \"title\": \"Summary\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5003,
+ "output_tokens": 263,
+ "cost_usd": 0.022638000000000002,
+ "seconds": 3.8143088817596436
+}

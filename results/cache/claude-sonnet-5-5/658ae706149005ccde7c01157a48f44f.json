@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction and recap of client-server model\"}, {\"start\": 6, \"title\": \"Problem: handling multiple sockets sequentially blocks\"}, {\"start\": 21, \"title\": \"Options for multiple file descriptors\"}, {\"start\": 36, \"title\": \"The select(2) system call\"}, {\"start\": 47, \"title\": \"Using select to handle two sockets\"}, {\"start\": 58, \"title\": \"Select on a single socket and its limits\"}, {\"start\": 74, \"title\": \"Forking a child per connection\"}, {\"start\": 89, \"title\": \"Summary and alternatives: poll, epoll, kqueue, libevent\"}, {\"start\": 99, \"title\": \"Final project and next topics\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5430,
+ "output_tokens": 245,
+ "cost_usd": 0.024166,
+ "seconds": 3.9281299114227295
+}

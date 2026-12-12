@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction and motivation\"}, {\"start\": 4, \"title\": \"The nearest-point distance problem\"}, {\"start\": 12, \"title\": \"Voronoi tessellation and Delaunay triangulation\"}, {\"start\": 23, \"title\": \"Libraries and the Wang-Tan algorithm\"}, {\"start\": 26, \"title\": \"Row-processing rules\"}, {\"start\": 39, \"title\": \"Stack-based procedure\"}, {\"start\": 58, \"title\": \"Performance analysis\"}, {\"start\": 64, \"title\": \"Geometric derivation of the bisector formula\"}, {\"start\": 83, \"title\": \"Exact formula and two-pass structure\"}, {\"start\": 90, \"title\": \"Parallelization\"}, {\"start\": 95, \"title\": \"Wrap-up and next video\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5091,
+ "output_tokens": 279,
+ "cost_usd": 0.02315,
+ "seconds": 3.6634607315063477
+}

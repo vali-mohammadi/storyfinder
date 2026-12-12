@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Opening and thanks\"}, {\"start\": 5, \"title\": \"Regulatory legitimacy\"}, {\"start\": 19, \"title\": \"Choosing what to talk about\"}, {\"start\": 24, \"title\": \"Financial exclusion of the other six billion\"}, {\"start\": 37, \"title\": \"Charity in the crypto community\"}, {\"start\": 53, \"title\": \"Remittances and fees on migrant money\"}, {\"start\": 74, \"title\": \"Do altcoins compete with bitcoin?\"}, {\"start\": 80, \"title\": \"Sovereign currency monopolies and choice\"}, {\"start\": 99, \"title\": \"Value through adoption, not authority\"}, {\"start\": 129, \"title\": \"Predicting a flood of currencies\"}, {\"start\": 146, \"title\": \"Currency as a social language\"}, {\"start\": 183, \"title\": \"Value from use, not authority\"}, {\"start\": 195, \"title\": \"Which currencies will survive\"}, {\"start\": 206, \"title\": \"Closing remarks\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 7009,
+ "output_tokens": 2748,
+ "cost_usd": 0.0027756,
+ "seconds": 15.206774950027466
+}

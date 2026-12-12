@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Cold open: the crash\"}, {\"start\": 9, \"title\": \"Intro and channel greeting\"}, {\"start\": 12, \"title\": \"Background: jet fighters and the DH110 design\"}, {\"start\": 30, \"title\": \"The Farnborough airshow history\"}, {\"start\": 43, \"title\": \"The disaster: switching to WG236\"}, {\"start\": 66, \"title\": \"The investigation and wooden wing fences\"}, {\"start\": 81, \"title\": \"Aftermath and legacy\"}, {\"start\": 87, \"title\": \"Outro and credits\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5065,
+ "output_tokens": 202,
+ "cost_usd": 0.022276,
+ "seconds": 4.1172120571136475
+}

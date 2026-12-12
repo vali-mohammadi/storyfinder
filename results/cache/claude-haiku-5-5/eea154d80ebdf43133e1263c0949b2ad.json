@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Intro\"}, {\"start\": 7, \"title\": \"Ferry and early bridge plans\"}, {\"start\": 16, \"title\": \"Original 1954 bridge design\"}, {\"start\": 21, \"title\": \"Bottleneck and 1971 expansion\"}, {\"start\": 28, \"title\": \"Lack of pier protection\"}, {\"start\": 36, \"title\": \"The ship and the pilot\"}, {\"start\": 57, \"title\": \"Rain and loss of visibility\"}, {\"start\": 68, \"title\": \"Survivors and rescue\"}, {\"start\": 73, \"title\": \"Investigation\"}, {\"start\": 77, \"title\": \"Who was to blame\"}, {\"start\": 80, \"title\": \"Pilot cleared\"}, {\"start\": 81, \"title\": \"Interim traffic on old bridge\"}, {\"start\": 82, \"title\": \"Decision to rebuild\"}, {\"start\": 87, \"title\": \"Fate of the Summit Venture\"}, {\"start\": 89, \"title\": \"Sources\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 6179,
+ "output_tokens": 1704,
+ "cost_usd": 0.0020876000000000002,
+ "seconds": 10.493390083312988
+}

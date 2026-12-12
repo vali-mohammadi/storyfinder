@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction\"}, {\"start\": 12, \"title\": \"Jet race background\"}, {\"start\": 18, \"title\": \"Development of the DH110\"}, {\"start\": 30, \"title\": \"The Farnborough airshow\"}, {\"start\": 43, \"title\": \"The day of the crash\"}, {\"start\": 66, \"title\": \"Investigation: pilot or plane\"}, {\"start\": 73, \"title\": \"The wooden wing fences\"}, {\"start\": 81, \"title\": \"Aftermath\"}, {\"start\": 87, \"title\": \"Outro\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5082,
+ "output_tokens": 1380,
+ "cost_usd": 0.0017062000000000002,
+ "seconds": 8.993043899536133
+}

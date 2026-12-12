@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Owen's 'Dulce et Decorum Est'\"}, {\"start\": 11, \"title\": \"Irony and Owen's voice\"}, {\"start\": 22, \"title\": \"Why Owen still matters\"}, {\"start\": 35, \"title\": \"British war poetry overview\"}, {\"start\": 39, \"title\": \"The war's toll on English poets\"}, {\"start\": 60, \"title\": \"Hardy's 'Channel Firing'\"}, {\"start\": 111, \"title\": \"Hardy's rural war poems\"}, {\"start\": 134, \"title\": \"Edward Thomas and Frost\"}, {\"start\": 141, \"title\": \"Thomas's 'Adlestrop'\"}, {\"start\": 173, \"title\": \"Sassoon's 'Blighters'\"}, {\"start\": 186, \"title\": \"Rosenberg's 'Louse Hunting'\"}, {\"start\": 214, \"title\": \"Owen's 'Strange Meeting'\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 11319,
+ "output_tokens": 2766,
+ "cost_usd": 0.0036466,
+ "seconds": 14.003093004226685
+}

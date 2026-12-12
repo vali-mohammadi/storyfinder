@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Can I publish my seed if I have a passphrase?\"}, {\"start\": 5, \"title\": \"How BIP-39 and PBKDF2 key stretching work\"}, {\"start\": 20, \"title\": \"Limited stretching rounds and brute-force hardware speeds\"}, {\"start\": 38, \"title\": \"Passphrases compared to brain wallets\"}, {\"start\": 56, \"title\": \"Don't roll your own crypto: the seed-splitting myth\"}, {\"start\": 80, \"title\": \"Why the BIP-39 balance shouldn't be altered\"}, {\"start\": 91, \"title\": \"Recommended practice for storing seed and passphrase\"}, {\"start\": 108, \"title\": \"Follow-up: PIN versus passphrase on a hardware wallet\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5244,
+ "output_tokens": 270,
+ "cost_usd": 0.023672000000000002,
+ "seconds": 4.611530065536499
+}

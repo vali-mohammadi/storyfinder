@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Zeros in the target hash as difficulty\"}, {\"start\": 4, \"title\": \"The bar analogy and binary halving\"}, {\"start\": 27, \"title\": \"How the difficulty target is determined\"}, {\"start\": 49, \"title\": \"Outro\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2717,
+ "output_tokens": 104,
+ "cost_usd": 0.011904,
+ "seconds": 3.0613629817962646
+}

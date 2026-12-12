@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Bob's question on full nodes with a hardware wallet\"}, {\"start\": 7, \"title\": \"Controlling your own keys\"}, {\"start\": 12, \"title\": \"Validating whether you have been paid\"}, {\"start\": 20, \"title\": \"Combining both aspects is hard\"}, {\"start\": 30, \"title\": \"Electrum Personal Server as a solution\"}, {\"start\": 38, \"title\": \"Other approaches\"}, {\"start\": 42, \"title\": \"Missing hardware wallet support in Bitcoin Core\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2872,
+ "output_tokens": 712,
+ "cost_usd": 0.0009302000000000001,
+ "seconds": 5.187170743942261
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Douglass's Fourth of July speech\"}, {\"start\": 21, \"title\": \"Course introduction: citizenship and being American\"}, {\"start\": 44, \"title\": \"A childhood memory at Minuteman Park\"}, {\"start\": 60, \"title\": \"John Jack's headstone and epitaph\"}, {\"start\": 99, \"title\": \"John Jack's life in colonial Concord\"}, {\"start\": 144, \"title\": \"Freedom intertwined with slavery\"}, {\"start\": 158, \"title\": \"Confederate scrip and national myths\"}, {\"start\": 177, \"title\": \"Histories of struggle, protest, control, and culture\"}, {\"start\": 200, \"title\": \"Present-day relevance: flags and the Obama election\"}, {\"start\": 236, \"title\": \"Calhoun College and the Confederate scrip at Yale\"}, {\"start\": 271, \"title\": \"Gone with the Wind ball and Trethewey's poem\"}, {\"start\": 304, \"title\": \"Local history and our obligation to learn it\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 10942,
+ "output_tokens": 349,
+ "cost_usd": 0.047254,
+ "seconds": 4.171705007553101
+}

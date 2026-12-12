@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction and rejecting Wall Street legitimacy\"}, {\"start\": 19, \"title\": \"Charity and the other six billion\"}, {\"start\": 41, \"title\": \"Bitcoin charity successes\"}, {\"start\": 52, \"title\": \"Remittances and the $75 billion in fees\"}, {\"start\": 74, \"title\": \"Altcoins, scarcity and currency as a choice\"}, {\"start\": 91, \"title\": \"Value from use, not sovereign authority\"}, {\"start\": 130, \"title\": \"Hundreds of thousands of currencies\"}, {\"start\": 146, \"title\": \"Currency as a language and social artifact\"}, {\"start\": 183, \"title\": \"Separating value from authority\"}, {\"start\": 195, \"title\": \"Future of currencies and closing\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 6991,
+ "output_tokens": 271,
+ "cost_usd": 0.030670000000000003,
+ "seconds": 4.064254999160767
+}

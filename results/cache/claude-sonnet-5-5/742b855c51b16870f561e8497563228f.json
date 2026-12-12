@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Reading Owen's \\\"Dulce et Decorum Est\\\"\"}, {\"start\": 11, \"title\": \"Irony and Owen's reception as soldier-witness\"}, {\"start\": 22, \"title\": \"Why teach a simple poem: Horace still quoted\"}, {\"start\": 36, \"title\": \"Overview: WWI poetry and the fate of English modernism\"}, {\"start\": 60, \"title\": \"Hardy's \\\"Channel Firing\\\"\"}, {\"start\": 111, \"title\": \"Hardy's other war poems and Kipling\"}, {\"start\": 134, \"title\": \"Edward Thomas and \\\"Adlestrop\\\"\"}, {\"start\": 173, \"title\": \"Sassoon and \\\"Blighters\\\"\"}, {\"start\": 185, \"title\": \"Rosenberg's \\\"Louse Hunting\\\"\"}, {\"start\": 213, \"title\": \"Owen's \\\"Strange Meeting\\\"\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 11297,
+ "output_tokens": 313,
+ "cost_usd": 0.048313999999999996,
+ "seconds": 3.9709560871124268
+}

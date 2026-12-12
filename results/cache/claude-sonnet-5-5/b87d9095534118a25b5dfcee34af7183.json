@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Assignments and course logistics\"}, {\"start\": 12, \"title\": \"Yeats's career story and the King Goll portrait\"}, {\"start\": 53, \"title\": \"Song, sound, and contrast with Frost\"}, {\"start\": 76, \"title\": \"Reading 'The Song of the Wandering Aengus'\"}, {\"start\": 122, \"title\": \"Yeats the aesthete and Pound's influence\"}, {\"start\": 142, \"title\": \"Responsibilities and 'A Coat'\"}, {\"start\": 168, \"title\": \"'The Fisherman' and cold passion\"}, {\"start\": 209, \"title\": \"Robert Gregory elegy and look ahead to 1916\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 10867,
+ "output_tokens": 242,
+ "cost_usd": 0.045884,
+ "seconds": 3.7936818599700928
+}

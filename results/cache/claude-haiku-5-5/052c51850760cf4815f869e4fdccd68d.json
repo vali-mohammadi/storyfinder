@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction\"}, {\"start\": 4, \"title\": \"Background: Yugoslavia's nuclear programme\"}, {\"start\": 13, \"title\": \"The RB reactor design\"}, {\"start\": 29, \"title\": \"The 1958 criticality accident\"}, {\"start\": 44, \"title\": \"Medical treatment and bone marrow grafts\"}, {\"start\": 61, \"title\": \"Proposing a dosimetry study\"}, {\"start\": 63, \"title\": \"IAEA agreement and reactor reactivation\"}, {\"start\": 70, \"title\": \"Low and high power phantom experiments\"}, {\"start\": 77, \"title\": \"Results and legacy of the experiment\"}, {\"start\": 84, \"title\": \"Verdict on the disaster scale\"}, {\"start\": 86, \"title\": \"Outro and credits\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5648,
+ "output_tokens": 1115,
+ "cost_usd": 0.0016869000000000003,
+ "seconds": 7.05066704750061
+}

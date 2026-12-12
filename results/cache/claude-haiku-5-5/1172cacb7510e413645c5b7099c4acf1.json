@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Coronavirus and the series\"}, {\"start\": 7, \"title\": \"Price and quantity of money\"}, {\"start\": 11, \"title\": \"What monetary policy means\"}, {\"start\": 16, \"title\": \"Central banks target the interest rate\"}, {\"start\": 23, \"title\": \"Different types of money, different rates\"}, {\"start\": 29, \"title\": \"Why bank rates follow the central bank\"}, {\"start\": 43, \"title\": \"The two key policy rates\"}, {\"start\": 54, \"title\": \"Controlling the quantity of money\"}, {\"start\": 60, \"title\": \"Private bank money creation\"}, {\"start\": 67, \"title\": \"Do bankers have unchecked control?\"}, {\"start\": 73, \"title\": \"How rates limit bank lending\"}, {\"start\": 89, \"title\": \"Tightening and loosening\"}, {\"start\": 96, \"title\": \"The goal of monetary policy\"}, {\"start\": 100, \"title\": \"Inflation targeting\"}, {\"start\": 111, \"title\": \"Unemployment and inflation\"}, {\"start\": 119, \"title\": \"How the interest rate affects the economy\"}, {\"start\": 132, \"title\": \"Theory versus practice\"}, {\"start\": 140, \"title\": \"Summary\"}, {\"start\": 149, \"title\": \"Outro and call to action\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5358,
+ "output_tokens": 2209,
+ "cost_usd": 0.0021758999999999997,
+ "seconds": 11.088764190673828
+}

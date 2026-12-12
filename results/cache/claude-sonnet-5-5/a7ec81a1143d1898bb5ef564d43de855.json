@@ -1,0 +1,8 @@
+{
+ "text": "{\"boundaries\": [{\"candidate\": 12, \"start\": 12}, {\"candidate\": 35, \"start\": 35}, {\"candidate\": 46, \"start\": 46}, {\"candidate\": 66, \"start\": 66}, {\"candidate\": 99, \"start\": 99}, {\"candidate\": 127, \"start\": 127}, {\"candidate\": 176, \"start\": 176}, {\"candidate\": 205, \"start\": 204}, {\"candidate\": 242, \"start\": 242}, {\"candidate\": 265, \"start\": 265}, {\"candidate\": 310, \"start\": 310}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5271,
+ "output_tokens": 187,
+ "cost_usd": 0.02295,
+ "seconds": 3.517886161804199
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Blockchains for IoT security\"}, {\"start\": 24, \"title\": \"Solar energy tokens and when tokens are needed\"}, {\"start\": 51, \"title\": \"Blockchain and securities markets\"}, {\"start\": 125, \"title\": \"Supply chains and permissioned ledgers\"}, {\"start\": 151, \"title\": \"Vehicular communications and PKI\"}, {\"start\": 167, \"title\": \"Identity management on blockchains\"}, {\"start\": 189, \"title\": \"Open identity, forgetting and ethics\"}, {\"start\": 239, \"title\": \"Voting and elections on blockchains\"}, {\"start\": 261, \"title\": \"White-paper tokens and implementation\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 8293,
+ "output_tokens": 241,
+ "cost_usd": 0.035578,
+ "seconds": 3.6044230461120605
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Course announcements and assignments\"}, {\"start\": 13, \"title\": \"Yeats's career as a modern story\"}, {\"start\": 17, \"title\": \"Yeats in costume: the King Goll portrait\"}, {\"start\": 38, \"title\": \"The story of King Goll\"}, {\"start\": 53, \"title\": \"King Goll as singer and song\"}, {\"start\": 59, \"title\": \"Yeats versus Frost\"}, {\"start\": 67, \"title\": \"Yeats's formal, seductive style\"}, {\"start\": 73, \"title\": \"Seductive enclosed worlds\"}, {\"start\": 76, \"title\": \"The Wind Among the Reeds\"}, {\"start\": 79, \"title\": \"Reading \\\"The Song of the Wandering Aengus\\\"\"}, {\"start\": 103, \"title\": \"Quest, desire and the golden apples\"}, {\"start\": 108, \"title\": \"Occult symbols and alchemy\"}, {\"start\": 122, \"title\": \"Yeats's lasting aesthetic bias\"}, {\"start\": 127, \"title\": \"Shift toward realist poetry\"}, {\"start\": 129, \"title\": \"Pound and Yeats's revisions\"}, {\"start\": 142, \"title\": \"Responsibilities and modernity\"}, {\"start\": 146, \"title\": \"\\\"A Coat\\\" and rejecting the audience\"}, {\"start\": 168, \"title\": \"\\\"The Fisherman\\\"\"}, {\"start\": 210, \"title\": \"Elegy for Robert Gregory\"}, {\"start\": 214, \"title\": \"Closing and next class\"}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 10893,
+ "output_tokens": 2207,
+ "cost_usd": 0.0032819,
+ "seconds": 11.593742847442627
+}

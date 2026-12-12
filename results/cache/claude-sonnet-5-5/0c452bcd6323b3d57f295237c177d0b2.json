@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Transactions in orphaned blocks\"}, {\"start\": 12, \"title\": \"Stuck one-satoshi transaction question\"}, {\"start\": 21, \"title\": \"Low fees work: replace-by-fee\"}, {\"start\": 38, \"title\": \"Child Pays For Parent\"}, {\"start\": 49, \"title\": \"Wallet refusal and manual double-spend\"}, {\"start\": 52, \"title\": \"Payroll example: start low, bump if needed\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3533,
+ "output_tokens": 170,
+ "cost_usd": 0.015828,
+ "seconds": 3.1899609565734863
+}

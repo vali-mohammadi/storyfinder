@@ -1,0 +1,8 @@
+{
+ "text": "{\"boundaries\": [{\"candidate\": 9, \"start\": 9}, {\"candidate\": 33, \"start\": 33}, {\"candidate\": 48, \"start\": 48}, {\"candidate\": 65, \"start\": 65}, {\"candidate\": 77, \"start\": 77}, {\"candidate\": 92, \"start\": 92}, {\"candidate\": 117, \"start\": 117}, {\"candidate\": 134, \"start\": 134}, {\"candidate\": 191, \"start\": 191}, {\"candidate\": 196, \"start\": 196}, {\"candidate\": 206, \"start\": 206}, {\"candidate\": 229, \"start\": 229}, {\"candidate\": 234, \"start\": 234}, {\"candidate\": 244, \"start\": 244}, {\"candidate\": 257, \"start\": 266}, {\"candidate\": 266, \"start\": 266}, {\"candidate\": 385, \"start\": 385}, {\"candidate\": 422, \"start\": 422}, {\"candidate\": 468, \"start\": 470}, {\"candidate\": 527, \"start\": 528}, {\"candidate\": 583, \"start\": 584}, {\"candidate\": 598, \"start\": 598}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 10776,
+ "output_tokens": 363,
+ "cost_usd": 0.04673,
+ "seconds": 4.816214084625244
+}

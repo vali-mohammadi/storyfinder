@@ -1,0 +1,8 @@
+{
+ "text": "{\"chapters\": [{\"start\": 0, \"title\": \"Introduction: the controversial wreck removal\"}, {\"start\": 6, \"title\": \"Background: the ship, ownership and insurance\"}, {\"start\": 22, \"title\": \"Lead up: the storm and the grounding\"}, {\"start\": 36, \"title\": \"Rescue and salvage attempts\"}, {\"start\": 53, \"title\": \"Leaking oil and the decision to burn\"}, {\"start\": 65, \"title\": \"The ship breaks apart and the bow is sunk\"}, {\"start\": 72, \"title\": \"Aftermath: lawsuits and the trespass case\"}, {\"start\": 83, \"title\": \"The crew and the criminal investigation\"}, {\"start\": 88, \"title\": \"Removal of the stern in 2008\"}, {\"start\": 95, \"title\": \"Environmental toll and rating\"}, {\"start\": 99, \"title\": \"Outro and credits\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 6069,
+ "output_tokens": 299,
+ "cost_usd": 0.027262,
+ "seconds": 3.6576976776123047
+}
