@@ -1,0 +1,22 @@
+name: Try it on my transcripts
+description: You want to split your own transcripts into chapters and have a question.
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste private transcripts or personal data here. Describe the shape, not the content.
+  - type: textarea
+    id: material
+    attributes:
+      label: Your material
+      description: Kind of recordings (lecture, interview, podcast), language, number of speakers, and rough length in sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What you want to know or where you are stuck.
+    validations:
+      required: true
